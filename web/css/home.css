@@ -1,0 +1,27 @@
+/* Home page: title bar, a rail of game circles on the left, the focused game on the right.
+   Progressive disclosure: only the focused game shows its best score, picture and description. */
+.home .title { font-size: clamp(30px, 4.4vw, 52px); line-height: 1; letter-spacing: .06em; }
+.bar { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-top: clamp(18px, 4vh, 40px); }
+.tools { display: flex; align-items: center; gap: 12px; }
+.cchip { display: flex; align-items: center; gap: 10px; padding: 6px 18px 6px 6px; border-radius: 999px; background: var(--deep); font-size: 13px; letter-spacing: .16em; }
+.cchip .dot { width: 36px; height: 36px; background: rgba(255,255,255,.18); }
+.gear { width: 56px; height: 56px; cursor: pointer; background: rgba(255,255,255,.2); }
+.gear.focus { background: var(--ink); color: var(--bg); box-shadow: var(--lss); }
+
+.body { position: relative; z-index: 1; display: flex; align-items: center; gap: clamp(32px, 6vw, 88px); min-height: calc(100vh - 150px); padding-bottom: 24px; }
+.rail { display: flex; flex-direction: column; gap: 30px; align-items: flex-start; flex: none; width: 250px; }   /* fixed, so the picture doesn't shift when the best-score tag appears */
+.gc { display: flex; align-items: center; gap: 16px; cursor: pointer; }
+.gc .dot { width: 84px; height: 84px; background: rgba(255,255,255,.2); }
+.gc.focus .dot { width: 104px; height: 104px; background: var(--ink); color: var(--bg); box-shadow: var(--lss); }
+.gc .tag { display: none; padding: 10px 18px; border-radius: 999px; background: var(--deep); font-size: 13px; letter-spacing: .16em; white-space: nowrap; }
+.gc.focus .tag { display: flex; gap: 8px; animation: fade .2s both; }
+
+.view { flex: 1; min-width: 0; }
+.detail { display: none; flex-direction: column; gap: 12px; align-items: flex-start; }
+#home[data-focus="0"] .detail[data-i="0"], #home[data-focus="1"] .detail[data-i="1"], #home[data-focus="2"] .detail[data-i="2"] { display: flex; animation: fade .25s both; }
+.thumb { width: min(640px, 100%); height: auto; display: block; border-radius: 32px; }
+.thumb [class*="a-"] { transform-box: fill-box; }
+.detail h2 { margin-top: 10px; font-size: clamp(28px, 3.6vw, 44px); letter-spacing: .06em; }
+.detail p { max-width: 560px; font-size: 14px; line-height: 1.8; letter-spacing: .12em; font-weight: 700; opacity: .92; }
+.ctl { display: inline-block; margin-top: 4px; padding: 9px 18px; border-radius: 999px; background: var(--deep); font-size: 12px; letter-spacing: .16em; }
+@media (max-width: 760px) { .body { flex-direction: column; align-items: flex-start; } .rail { flex-direction: row; width: auto; } .gc .tag { display: none !important; } }

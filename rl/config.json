@@ -1,0 +1,19 @@
+{
+  "CX": 400,
+  "CY": 332,
+  "R0": 250,
+  "RMIN": 90,
+  "DISC": 22,
+  "START": 120,
+  "ACC": 1500,
+  "DAMP": 1.5,
+  "VMAX": 420,
+  "M": 1,
+  "REST": 0.9,
+  "GRACE": 4,
+  "SHRINK": 14,
+  "ROUND_MAX": 60,
+  "DT": 0.016666666666666666,
+  "FRAME_SKIP": 4,
+  "OPP_NOISE": 0.7
+}

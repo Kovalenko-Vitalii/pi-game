@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pi Arcade</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/home.css">
+<script src="js/theme.js"></script>
+<script src="js/settings.js"></script>
+</head>
+<body class="home">
+<canvas id="bg"></canvas>
+<div class="page">
+<div class="wrap" id="home" data-focus="0">
+  <header class="bar">
+    <h1 class="title">PI ARCADE</h1>
+    <div class="tools">
+      <div class="cchip" id="ctl-chip" title="Current controller (change it in Settings)"><i class="dot" id="ctl-icon"></i><span id="ctl-name">Keyboard</span></div>
+      <div class="mi dot gear" id="open-settings" role="button" aria-label="Settings"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="6"/><path d="M24 6v7 M24 35v7 M6 24h7 M35 24h7 M11.3 11.3l5 5 M31.7 31.7l5 5 M36.7 11.3l-5 5 M16.3 31.7l-5 5"/></svg></div>
+    </div>
+  </header>
+  <main class="body">
+    <nav class="rail" aria-label="Games"><div class="gc mi" role="link" data-href="shooter.html" aria-label="Space Shooter"><i class="dot"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 22l9 18H15z"/><path d="M24 8v8"/><rect x="9" y="10" width="7" height="7" rx="1.5"/><rect x="32" y="12" width="7" height="7" rx="1.5"/></svg></i><span class="tag">Best <b data-best="shooter">–</b></span></div><div class="gc mi" role="link" data-href="sumo.html" aria-label="Sumo Bumpers"><i class="dot"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="18"/><circle cx="16.5" cy="24" r="5.5" fill="currentColor" stroke="none"/><circle cx="31.5" cy="24" r="5.5"/></svg></i><span class="tag">Best <b data-best="sumo">–</b></span></div><div class="gc mi" role="link" data-href="balance.html" aria-label="Balance Board"><i class="dot"><svg viewBox="0 0 48 48" aria-hidden="true"><g transform="rotate(-14 24 30)"><rect x="6" y="30" width="36" height="6" rx="3"/></g><circle cx="19" cy="21" r="5.5" fill="currentColor" stroke="none"/><path d="M24 37l-6 7h12z"/></svg></i><span class="tag">Best <b data-best="balance">–</b></span></div></nav>
+    <section class="view"><div class="detail" data-i="0"><svg class="thumb" viewBox="0 0 320 200" aria-hidden="true"><rect width="320" height="200" fill="var(--tile)"/><g class="a-fall"><polygon fill="var(--tshadow)" points="60.0,20.0 88.0,20.0 508.0,440.0 508.0,468.0 480.0,468.0 60.0,48.0"/><rect x="60" y="20" width="28" height="28" rx="4.48" fill="var(--thole)"/><polygon fill="var(--tshadow)" points="232.0,34.0 260.0,34.0 680.0,454.0 680.0,482.0 652.0,482.0 232.0,62.0"/><rect x="232" y="34" width="28" height="28" rx="4.48" fill="var(--thole)"/><polygon fill="var(--tshadow)" points="146.0,12.0 190.0,12.0 610.0,432.0 610.0,476.0 566.0,476.0 146.0,56.0"/><rect x="146" y="12" width="44" height="44" rx="7.04" fill="var(--thole)"/><rect x="158" y="24" width="20" height="20" rx="4" fill="var(--thole2)"/></g><g class="a-fall2"><polygon fill="var(--tshadow)" points="104.0,84.0 124.0,84.0 544.0,504.0 544.0,524.0 524.0,524.0 104.0,104.0"/><rect x="104" y="84" width="20" height="20" rx="3.2" fill="var(--thole)"/><polygon fill="var(--tshadow)" points="268.0,92.0 288.0,92.0 708.0,512.0 708.0,532.0 688.0,532.0 268.0,112.0"/><rect x="268" y="92" width="20" height="20" rx="3.2" fill="var(--thole)"/></g><g class="a-ship"><polygon fill="var(--tshadow)" points="144.0,178.0 160.0,146.0 580.0,566.0 596.0,598.0 564.0,598.0"/><polygon fill="#fff" points="160,146 176,178 144,178"/></g><g class="a-shot"><polygon fill="var(--tshadow)" points="157.0,112.0 163.0,112.0 253.0,202.0 253.0,220.0 247.0,220.0 157.0,130.0"/><rect x="157" y="112" width="6" height="18" rx="3" fill="#fff"/></g></svg><h2>Space Shooter</h2><p>Slide along the bottom and shoot the drifting asteroids. Your ammo recharges, so pick your shots.</p><span class="ctl">Move · fire</span></div><div class="detail" data-i="1"><svg class="thumb" viewBox="0 0 320 200" aria-hidden="true"><rect width="320" height="200" fill="var(--tile)"/><circle cx="160.0" cy="100.0" r="84.0" fill="var(--tshadow)"/><circle cx="580.0" cy="520.0" r="84.0" fill="var(--tshadow)"/><polygon fill="var(--tshadow)" points="219.4,40.6 100.6,159.4 520.6,579.4 639.4,460.6"/><circle cx="160" cy="100" r="84" fill="var(--tlite)"/><g class="a-sumo1"><circle cx="122.0" cy="100.0" r="22.0" fill="var(--tshadow)"/><circle cx="542.0" cy="520.0" r="22.0" fill="var(--tshadow)"/><polygon fill="var(--tshadow)" points="137.6,84.4 106.4,115.6 526.4,535.6 557.6,504.4"/><circle cx="122" cy="100" r="22" fill="#fff"/></g><g class="a-sumo2"><circle cx="198.0" cy="100.0" r="22.0" fill="var(--tshadow)"/><circle cx="618.0" cy="520.0" r="22.0" fill="var(--tshadow)"/><polygon fill="var(--tshadow)" points="213.6,84.4 182.4,115.6 602.4,535.6 633.6,504.4"/><circle cx="198" cy="100" r="22" fill="var(--thole)"/></g></svg><h2>Sumo Bumpers</h2><p>Shove the other disc off a shrinking platform. Last one on wins.</p><span class="ctl">Push</span></div><div class="detail" data-i="2"><svg class="thumb" viewBox="0 0 320 200" aria-hidden="true"><rect width="320" height="200" fill="var(--tile)"/><rect x="26" y="20" width="268" height="160" rx="22" fill="rgba(255,255,255,.1)"/><circle cx="86" cy="56" r="15" fill="var(--thole)"/><circle cx="86" cy="56" r="9.9" fill="var(--thole2)"/><circle cx="236" cy="66" r="19" fill="var(--thole)"/><circle cx="236" cy="66" r="12.5" fill="var(--thole2)"/><circle cx="120" cy="142" r="17" fill="var(--thole)"/><circle cx="120" cy="142" r="11.2" fill="var(--thole2)"/><polygon fill="var(--tshadow)" points="232.0,128.0 256.0,128.0 676.0,548.0 676.0,572.0 652.0,572.0 232.0,152.0"/><rect x="232" y="128" width="24" height="24" rx="5" fill="var(--accent)"/><g class="a-tiltb"><circle cx="78.0" cy="100.0" r="17.0" fill="var(--tshadow)"/><circle cx="498.0" cy="520.0" r="17.0" fill="var(--tshadow)"/><polygon fill="var(--tshadow)" points="90.0,88.0 66.0,112.0 486.0,532.0 510.0,508.0"/><circle cx="78" cy="100" r="17" fill="#fff"/></g></svg><h2>Balance Board</h2><p>Tilt the board to roll the ball. Collect green squares, dodge the holes.</p><span class="ctl">Tilt · shockwave</span></div></section>
+  </main>
+</div>
+</div>
+<template data-ctl="keyboard"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="5" y="12" width="38" height="24" rx="4"/><path d="M12 20h2 M19 20h2 M26 20h2 M33 20h2 M14 28h20"/></svg></template><template data-ctl="joystick"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="9" y="34" width="30" height="8" rx="4"/><path d="M24 34V19"/><circle cx="24" cy="13" r="6.5" fill="currentColor" stroke="none"/></svg></template><template data-ctl="tilt"><svg viewBox="0 0 48 48" aria-hidden="true"><g transform="rotate(-20 24 24)"><rect x="5" y="13" width="38" height="22" rx="4"/><circle cx="15" cy="24" r="2" fill="currentColor" stroke="none"/><circle cx="24" cy="24" r="2" fill="currentColor" stroke="none"/><circle cx="33" cy="24" r="2" fill="currentColor" stroke="none"/></g></svg></template>
+<div class="modal" id="modal" hidden></div>
+<script src="js/deco.js"></script>
+<script src="js/input.js"></script>
+<script src="vendor/mqtt/mqtt.min.js"></script>
+<script src="js/pad.js"></script>
+<script src="js/menu.js"></script>
+<script src="js/mainmenu.js"></script>
+</body>
+</html>

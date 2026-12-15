@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pi Arcade · control room</title>
+<link rel="stylesheet" href="/dashboard/dashboard.css">
+</head>
+<body>
+<header>
+  <div class="brand"><span class="dot"></span> Pi Arcade <small>control room</small></div>
+  <div class="chips" aria-live="polite">
+    <span class="chip" id="chip-broker">Broker …</span>
+    <span class="chip" id="chip-ctl">Controller …</span>
+  </div>
+</header>
+
+<div id="lost" class="banner" hidden>The dashboard server does not answer. Is <code>game-host</code> still running?</div>
+
+<main>
+  <section class="glance" aria-label="At a glance">
+    <div class="tile" id="t-ctl"><h2>Controller</h2><p class="big" id="v-ctl">…</p><p class="sub" id="s-ctl"></p></div>
+    <div class="tile" id="t-link"><h2>Link</h2><p class="big" id="v-link">…</p><p class="sub" id="s-link"></p></div>
+    <div class="tile" id="t-ges"><h2>Last gesture</h2><p class="big" id="v-ges">none yet</p><p class="sub" id="s-ges"></p></div>
+  </section>
+
+  <section class="card live" aria-label="Live controller">
+    <h2>Live</h2>
+    <div class="live-row">
+      <div class="pad" id="pad" role="img" aria-label="Tilt of the controller"><span class="ring"></span><span class="cross"></span><span class="dotv" id="tiltdot"></span></div>
+      <div class="readout">
+        <p><b>Tilt</b> <span id="r-tilt">–</span></p>
+        <p><b>Stick</b> <span id="r-joy">–</span></p>
+        <div class="arrows" aria-hidden="true"><i id="a-up">▲</i><i id="a-left">◀</i><i id="a-press">●</i><i id="a-right">▶</i><i id="a-down">▼</i></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="card" aria-label="Gesture log">
+    <div class="row"><h2>Gestures <small>(audit trail)</small></h2><a class="btn" href="/api/events.csv">Download CSV</a></div>
+    <table>
+      <thead><tr><th>Time</th><th>Gesture</th><th>Confidence</th><th class="num">#</th></tr></thead>
+      <tbody id="events"><tr><td colspan="4" class="empty">Nothing yet. Shake or click the Pi.</td></tr></tbody>
+    </table>
+    <p class="more" id="more" hidden></p>
+  </section>
+
+  <details class="card">
+    <summary>Details: link quality, broker, what is stored</summary>
+    <div class="grid2">
+      <table class="kv">
+        <tbody>
+          <tr><th>Messages per second</th><td id="d-rate">–</td></tr>
+          <tr><th>Gap between messages, median</th><td id="d-p50">–</td></tr>
+          <tr><th>Gap, 95th percentile</th><td id="d-p95">–</td></tr>
+          <tr><th>Longest gap</th><td id="d-max">–</td></tr>
+          <tr><th>Received</th><td id="d-recv">–</td></tr>
+          <tr><th>Lost (gaps in the numbering)</th><td id="d-lost">–</td></tr>
+          <tr><th>Loss</th><td id="d-loss">–</td></tr>
+          <tr><th>Unreadable / ignored</th><td id="d-bad">–</td></tr>
+        </tbody>
+      </table>
+      <table class="kv">
+        <tbody>
+          <tr><th>Broker</th><td id="d-broker">–</td></tr>
+          <tr><th>Controller reports</th><td id="d-reported">–</td></tr>
+          <tr><th>Sensor</th><td id="d-hat">–</td></tr>
+          <tr><th>Last message</th><td id="d-age">–</td></tr>
+          <tr><th>Dashboard running for</th><td id="d-up">–</td></tr>
+          <tr><th>Gestures in the log</th><td id="d-counts">–</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <h3>What is stored</h3>
+    <p class="note">The motion data stays on the controller: only the decision (shake or click, with a confidence) is sent. This page keeps the latest live reading in memory and counts messages; it does <b>not</b> save the motion stream.
+      Gestures and connection changes are written to <code>data/audit.jsonl</code> with a time, nothing else.</p>
+    <p class="note">The gap numbers describe how steadily the controller's messages arrive (it sends at least every 0.1 s). They are not a delay: the controller and this machine have different clocks.</p>
+  </details>
+</main>
+<footer>Refreshes about 6 times a second.</footer>
+<script src="/dashboard/dashboard.js"></script>
+</body>
+</html>

@@ -1,0 +1,25 @@
+[project]
+name = "game-host"
+version = "0.1.0"
+description = "Pi A: serves the Pi Arcade games (Flask) next to the MQTT broker. Runs the same on a laptop."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["flask>=3.0", "paho-mqtt>=2.1"]
+
+[dependency-groups]
+dev = ["pytest>=8"]
+# Only for a laptop with no mosquitto installed: a small Python broker. Not used on the Pi.
+broker = ["amqtt>=0.11"]
+
+[project.scripts]
+game-host = "game_host.main:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/game_host"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
