@@ -2,6 +2,7 @@
   'use strict';
   const U = PiGames.Util, Particles = PiGames.Particles, T = U.text;
   const C = SumoSim.C, AI = SumoAI;
+  const LEVEL_KEY = 'piarcade.sumo.opponent2';
   const STEP = 4;                         // opponent decides every 4 sim steps (15 Hz), like a trained policy would
 
   PiGames.run({
@@ -11,10 +12,18 @@
       const policies = [];
       const seedParam = new URLSearchParams(location.search).get('seed');
 
-      // One opponent: the network trained with reinforcement learning (rl/). Should its file not load, the scripted Medium takes its place.
+      // Two opponents. Simple = the network trained with reinforcement learning (rl/). Hard = the hand-written rules (sumo-ai.js).
+      // Hard is the default. If the network file did not load, Simple falls back to the scripted Medium so the game still works.
+      const NAMES = ['Simple', 'Hard'], HARD = 1;
+      let level = HARD;
+      try { const v = localStorage.getItem(LEVEL_KEY); if (v !== null && (+v === 0 || +v === 1)) level = +v; } catch (e) {}
       function makeOpp(seed) {
-        return policies.length ? new ArcadeMlp.Mlp(Object.assign({}, policies[0], { frame_skip: 1 }))   // one decision per STEP, as in training
-          : new AI.Scripted(AI.LEVELS[1], seed);
+        let o;
+        if (level === HARD) o = new AI.Scripted(AI.LEVELS[2], seed);
+        else if (policies.length) o = new ArcadeMlp.Mlp(Object.assign({}, policies[0], { frame_skip: 1 }));   // one decision per STEP, as in training
+        else o = new AI.Scripted(AI.LEVELS[1], seed);
+        o.name = NAMES[level];
+        return o;
       }
       if (/^https?:/.test(location.protocol)) try {
         fetch('policies/sumo_dqn.json').then(function (r) { return r.ok ? r.json() : Promise.reject(); })
@@ -30,6 +39,12 @@
           'Each match is one duel. Win it to score 1, lose it and you lose a life (3 lives).',
           'The platform shrinks after a few seconds, so someone has to go.'
         ],
+        options: [{
+          label: 'Opponent',
+          values: NAMES,
+          index: function () { return level; },
+          set: function (i) { level = i; try { localStorage.setItem(LEVEL_KEY, String(i)); } catch (e) {} }
+        }],
         score: 0, over: false,
         finalText: function () { return 'Matches won  ' + g.score + '  ·  vs ' + opp.name; }
       };

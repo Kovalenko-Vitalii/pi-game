@@ -1,0 +1,40 @@
+{
+ "kind": "rule",
+ "features": [
+  "std_hp",
+  "rms_mag",
+  "mag_max",
+  "n_peaks",
+  "peak_max",
+  "peak_mean",
+  "peak_interval",
+  "first_peak_pos",
+  "quiet_tail",
+  "z_share",
+  "drift"
+ ],
+ "classes": [
+  "click",
+  "none",
+  "shake"
+ ],
+ "rule": {
+  "shake_min_peaks": 6,
+  "shake_min_mean": 0.3,
+  "click_max_peaks": 4,
+  "click_min_peak": 1.0,
+  "click_min_tail": 0.25,
+  "click_max_drift": 0.8
+ },
+ "meta": {
+  "trained": "2026-12-15T23:27:29",
+  "trials": 172,
+  "windows": 3184,
+  "depth": 6,
+  "people": [
+   "filip"
+  ],
+  "tested_on": "53 held-out trials",
+  "test_macro_f1": 0.9568050681040597
+ }
+}

@@ -1,0 +1,1801 @@
+model,run,call,latency_ms
+rule (baseline),1,0,0.5145
+rule (baseline),1,1,0.5181
+rule (baseline),1,2,0.5103
+rule (baseline),1,3,0.5103
+rule (baseline),1,4,0.5053
+rule (baseline),1,5,0.5167
+rule (baseline),1,6,0.5062
+rule (baseline),1,7,0.5321
+rule (baseline),1,8,0.5007
+rule (baseline),1,9,0.5019
+rule (baseline),1,10,0.4972
+rule (baseline),1,11,0.5033
+rule (baseline),1,12,0.5146
+rule (baseline),1,13,0.5047
+rule (baseline),1,14,0.5119
+rule (baseline),1,15,0.5177
+rule (baseline),1,16,0.5031
+rule (baseline),1,17,0.5044
+rule (baseline),1,18,0.5100
+rule (baseline),1,19,0.5089
+rule (baseline),1,20,0.5025
+rule (baseline),1,21,0.5115
+rule (baseline),1,22,0.5105
+rule (baseline),1,23,0.5261
+rule (baseline),1,24,0.5075
+rule (baseline),1,25,0.5191
+rule (baseline),1,26,0.5102
+rule (baseline),1,27,0.5254
+rule (baseline),1,28,0.5407
+rule (baseline),1,29,0.5398
+rule (baseline),1,30,0.5553
+rule (baseline),1,31,0.5091
+rule (baseline),1,32,0.6538
+rule (baseline),1,33,0.5182
+rule (baseline),1,34,0.5221
+rule (baseline),1,35,0.5137
+rule (baseline),1,36,0.5150
+rule (baseline),1,37,0.5183
+rule (baseline),1,38,0.6041
+rule (baseline),1,39,0.5223
+rule (baseline),1,40,0.5102
+rule (baseline),1,41,0.5299
+rule (baseline),1,42,0.5312
+rule (baseline),1,43,0.5108
+rule (baseline),1,44,0.5158
+rule (baseline),1,45,0.5792
+rule (baseline),1,46,0.5151
+rule (baseline),1,47,0.5069
+rule (baseline),1,48,0.5104
+rule (baseline),1,49,0.5280
+rule (baseline),1,50,0.5143
+rule (baseline),1,51,0.5143
+rule (baseline),1,52,0.5295
+rule (baseline),1,53,0.7169
+rule (baseline),1,54,0.5928
+rule (baseline),1,55,0.5577
+rule (baseline),1,56,0.5257
+rule (baseline),1,57,0.5375
+rule (baseline),1,58,0.5802
+rule (baseline),1,59,0.5542
+rule (baseline),1,60,0.5155
+rule (baseline),1,61,0.5171
+rule (baseline),1,62,0.5147
+rule (baseline),1,63,0.5158
+rule (baseline),1,64,0.5220
+rule (baseline),1,65,0.6493
+rule (baseline),1,66,0.5205
+rule (baseline),1,67,0.5302
+rule (baseline),1,68,0.5298
+rule (baseline),1,69,0.5171
+rule (baseline),1,70,0.5235
+rule (baseline),1,71,0.5165
+rule (baseline),1,72,0.5192
+rule (baseline),1,73,0.5089
+rule (baseline),1,74,0.5347
+rule (baseline),1,75,0.5224
+rule (baseline),1,76,0.5146
+rule (baseline),1,77,0.5193
+rule (baseline),1,78,0.5189
+rule (baseline),1,79,0.5117
+rule (baseline),1,80,0.5102
+rule (baseline),1,81,0.5151
+rule (baseline),1,82,0.5353
+rule (baseline),1,83,0.5015
+rule (baseline),1,84,0.5061
+rule (baseline),1,85,0.5027
+rule (baseline),1,86,0.5040
+rule (baseline),1,87,0.4992
+rule (baseline),1,88,0.5050
+rule (baseline),1,89,0.5020
+rule (baseline),1,90,0.5196
+rule (baseline),1,91,0.5129
+rule (baseline),1,92,0.5059
+rule (baseline),1,93,0.5009
+rule (baseline),1,94,0.5017
+rule (baseline),1,95,0.5036
+rule (baseline),1,96,0.5001
+rule (baseline),1,97,0.4988
+rule (baseline),1,98,0.5201
+rule (baseline),1,99,0.4925
+rule (baseline),1,100,0.5081
+rule (baseline),1,101,0.5043
+rule (baseline),1,102,0.5072
+rule (baseline),1,103,0.5082
+rule (baseline),1,104,0.5046
+rule (baseline),1,105,0.5031
+rule (baseline),1,106,0.5121
+rule (baseline),1,107,0.5074
+rule (baseline),1,108,0.5042
+rule (baseline),1,109,0.5097
+rule (baseline),1,110,0.4976
+rule (baseline),1,111,0.5030
+rule (baseline),1,112,0.5082
+rule (baseline),1,113,0.5168
+rule (baseline),1,114,0.4963
+rule (baseline),1,115,0.5023
+rule (baseline),1,116,0.5026
+rule (baseline),1,117,0.5162
+rule (baseline),1,118,0.5103
+rule (baseline),1,119,0.5063
+rule (baseline),1,120,0.5031
+rule (baseline),1,121,0.5206
+rule (baseline),1,122,0.5127
+rule (baseline),1,123,0.5234
+rule (baseline),1,124,0.5832
+rule (baseline),1,125,0.5401
+rule (baseline),1,126,0.5325
+rule (baseline),1,127,0.5750
+rule (baseline),1,128,0.6403
+rule (baseline),1,129,0.5139
+rule (baseline),1,130,0.5070
+rule (baseline),1,131,0.4953
+rule (baseline),1,132,0.5074
+rule (baseline),1,133,0.4971
+rule (baseline),1,134,0.5080
+rule (baseline),1,135,0.5013
+rule (baseline),1,136,0.5180
+rule (baseline),1,137,0.4978
+rule (baseline),1,138,0.5063
+rule (baseline),1,139,0.5019
+rule (baseline),1,140,0.6725
+rule (baseline),1,141,0.5152
+rule (baseline),1,142,0.5067
+rule (baseline),1,143,0.5083
+rule (baseline),1,144,0.6432
+rule (baseline),1,145,0.5108
+rule (baseline),1,146,0.5020
+rule (baseline),1,147,0.5080
+rule (baseline),1,148,0.5325
+rule (baseline),1,149,0.5138
+rule (baseline),1,150,0.5094
+rule (baseline),1,151,0.5280
+rule (baseline),1,152,0.5155
+rule (baseline),1,153,0.5108
+rule (baseline),1,154,0.5014
+rule (baseline),1,155,0.4990
+rule (baseline),1,156,0.4981
+rule (baseline),1,157,0.5198
+rule (baseline),1,158,0.5174
+rule (baseline),1,159,0.5316
+rule (baseline),1,160,0.5110
+rule (baseline),1,161,0.5136
+rule (baseline),1,162,0.5118
+rule (baseline),1,163,0.5114
+rule (baseline),1,164,0.5083
+rule (baseline),1,165,0.5085
+rule (baseline),1,166,0.5025
+rule (baseline),1,167,0.5106
+rule (baseline),1,168,0.4989
+rule (baseline),1,169,0.5282
+rule (baseline),1,170,0.5043
+rule (baseline),1,171,0.5086
+rule (baseline),1,172,0.5140
+rule (baseline),1,173,0.5082
+rule (baseline),1,174,0.5277
+rule (baseline),1,175,0.5060
+rule (baseline),1,176,0.4994
+rule (baseline),1,177,0.5043
+rule (baseline),1,178,0.4991
+rule (baseline),1,179,0.4991
+rule (baseline),1,180,0.5001
+rule (baseline),1,181,0.5178
+rule (baseline),1,182,0.5260
+rule (baseline),1,183,0.5181
+rule (baseline),1,184,0.5258
+rule (baseline),1,185,0.5076
+rule (baseline),1,186,0.5092
+rule (baseline),1,187,0.5100
+rule (baseline),1,188,0.5116
+rule (baseline),1,189,0.5062
+rule (baseline),1,190,0.5431
+rule (baseline),1,191,0.5296
+rule (baseline),1,192,0.5127
+rule (baseline),1,193,0.5113
+rule (baseline),1,194,0.5142
+rule (baseline),1,195,0.5111
+rule (baseline),1,196,0.5110
+rule (baseline),1,197,0.5119
+rule (baseline),1,198,0.5549
+rule (baseline),1,199,0.5218
+rule (baseline),2,0,0.5490
+rule (baseline),2,1,0.5290
+rule (baseline),2,2,0.5388
+rule (baseline),2,3,0.5220
+rule (baseline),2,4,0.5256
+rule (baseline),2,5,0.5759
+rule (baseline),2,6,0.5247
+rule (baseline),2,7,0.5187
+rule (baseline),2,8,0.5163
+rule (baseline),2,9,0.5155
+rule (baseline),2,10,0.5163
+rule (baseline),2,11,0.5199
+rule (baseline),2,12,0.5337
+rule (baseline),2,13,0.5191
+rule (baseline),2,14,0.5246
+rule (baseline),2,15,0.5194
+rule (baseline),2,16,0.5140
+rule (baseline),2,17,0.5189
+rule (baseline),2,18,0.5314
+rule (baseline),2,19,0.5195
+rule (baseline),2,20,0.5299
+rule (baseline),2,21,0.5167
+rule (baseline),2,22,0.5191
+rule (baseline),2,23,0.5259
+rule (baseline),2,24,0.5178
+rule (baseline),2,25,0.5249
+rule (baseline),2,26,0.5203
+rule (baseline),2,27,0.5202
+rule (baseline),2,28,0.6107
+rule (baseline),2,29,0.5129
+rule (baseline),2,30,0.5302
+rule (baseline),2,31,0.5191
+rule (baseline),2,32,0.5230
+rule (baseline),2,33,0.5451
+rule (baseline),2,34,0.5169
+rule (baseline),2,35,0.5315
+rule (baseline),2,36,0.5190
+rule (baseline),2,37,0.5185
+rule (baseline),2,38,0.5148
+rule (baseline),2,39,0.5175
+rule (baseline),2,40,0.5127
+rule (baseline),2,41,0.5257
+rule (baseline),2,42,0.6560
+rule (baseline),2,43,0.6022
+rule (baseline),2,44,0.5593
+rule (baseline),2,45,0.5616
+rule (baseline),2,46,0.5877
+rule (baseline),2,47,0.5799
+rule (baseline),2,48,0.5990
+rule (baseline),2,49,0.5944
+rule (baseline),2,50,0.5277
+rule (baseline),2,51,0.5793
+rule (baseline),2,52,0.5297
+rule (baseline),2,53,0.5293
+rule (baseline),2,54,0.5272
+rule (baseline),2,55,0.5157
+rule (baseline),2,56,0.5677
+rule (baseline),2,57,0.5269
+rule (baseline),2,58,0.6498
+rule (baseline),2,59,0.5172
+rule (baseline),2,60,0.5159
+rule (baseline),2,61,0.5125
+rule (baseline),2,62,0.5253
+rule (baseline),2,63,0.5161
+rule (baseline),2,64,0.5312
+rule (baseline),2,65,0.5121
+rule (baseline),2,66,0.5133
+rule (baseline),2,67,0.5163
+rule (baseline),2,68,0.5296
+rule (baseline),2,69,0.5150
+rule (baseline),2,70,0.5138
+rule (baseline),2,71,0.5331
+rule (baseline),2,72,0.5168
+rule (baseline),2,73,0.5163
+rule (baseline),2,74,0.5266
+rule (baseline),2,75,0.5215
+rule (baseline),2,76,0.5149
+rule (baseline),2,77,0.5189
+rule (baseline),2,78,0.5201
+rule (baseline),2,79,0.5289
+rule (baseline),2,80,0.5161
+rule (baseline),2,81,0.5035
+rule (baseline),2,82,0.5058
+rule (baseline),2,83,0.5055
+rule (baseline),2,84,0.5076
+rule (baseline),2,85,0.5068
+rule (baseline),2,86,0.5056
+rule (baseline),2,87,0.5344
+rule (baseline),2,88,0.5091
+rule (baseline),2,89,0.5094
+rule (baseline),2,90,0.5134
+rule (baseline),2,91,0.5199
+rule (baseline),2,92,0.5092
+rule (baseline),2,93,0.5088
+rule (baseline),2,94,0.5018
+rule (baseline),2,95,0.5211
+rule (baseline),2,96,0.5076
+rule (baseline),2,97,0.5009
+rule (baseline),2,98,0.5065
+rule (baseline),2,99,0.4969
+rule (baseline),2,100,0.5000
+rule (baseline),2,101,0.5185
+rule (baseline),2,102,0.5182
+rule (baseline),2,103,0.5239
+rule (baseline),2,104,0.5033
+rule (baseline),2,105,0.5089
+rule (baseline),2,106,0.5026
+rule (baseline),2,107,0.5072
+rule (baseline),2,108,0.5020
+rule (baseline),2,109,0.5080
+rule (baseline),2,110,0.5198
+rule (baseline),2,111,0.5052
+rule (baseline),2,112,0.4987
+rule (baseline),2,113,0.5013
+rule (baseline),2,114,0.4999
+rule (baseline),2,115,0.5090
+rule (baseline),2,116,0.5002
+rule (baseline),2,117,0.5198
+rule (baseline),2,118,0.5650
+rule (baseline),2,119,0.5153
+rule (baseline),2,120,0.5197
+rule (baseline),2,121,0.5090
+rule (baseline),2,122,0.5066
+rule (baseline),2,123,0.5051
+rule (baseline),2,124,0.5023
+rule (baseline),2,125,0.5115
+rule (baseline),2,126,0.5733
+rule (baseline),2,127,0.5101
+rule (baseline),2,128,0.5174
+rule (baseline),2,129,0.5038
+rule (baseline),2,130,0.5028
+rule (baseline),2,131,0.4980
+rule (baseline),2,132,0.4961
+rule (baseline),2,133,0.5117
+rule (baseline),2,134,0.5047
+rule (baseline),2,135,0.5114
+rule (baseline),2,136,0.5066
+rule (baseline),2,137,0.5002
+rule (baseline),2,138,0.5089
+rule (baseline),2,139,0.4999
+rule (baseline),2,140,0.5252
+rule (baseline),2,141,0.5245
+rule (baseline),2,142,0.5160
+rule (baseline),2,143,0.5116
+rule (baseline),2,144,0.5066
+rule (baseline),2,145,0.5094
+rule (baseline),2,146,0.5065
+rule (baseline),2,147,0.5043
+rule (baseline),2,148,0.5248
+rule (baseline),2,149,0.5245
+rule (baseline),2,150,0.5173
+rule (baseline),2,151,0.5154
+rule (baseline),2,152,0.5157
+rule (baseline),2,153,0.5145
+rule (baseline),2,154,0.5078
+rule (baseline),2,155,0.5052
+rule (baseline),2,156,0.5036
+rule (baseline),2,157,0.5360
+rule (baseline),2,158,0.5158
+rule (baseline),2,159,0.5241
+rule (baseline),2,160,0.5100
+rule (baseline),2,161,0.5134
+rule (baseline),2,162,0.5113
+rule (baseline),2,163,0.5093
+rule (baseline),2,164,0.5179
+rule (baseline),2,165,0.5090
+rule (baseline),2,166,0.5058
+rule (baseline),2,167,0.5086
+rule (baseline),2,168,0.5073
+rule (baseline),2,169,0.5250
+rule (baseline),2,170,0.5145
+rule (baseline),2,171,0.5157
+rule (baseline),2,172,0.5136
+rule (baseline),2,173,0.5088
+rule (baseline),2,174,0.5162
+rule (baseline),2,175,0.5060
+rule (baseline),2,176,0.5032
+rule (baseline),2,177,0.5050
+rule (baseline),2,178,0.5102
+rule (baseline),2,179,0.5140
+rule (baseline),2,180,0.5185
+rule (baseline),2,181,0.5245
+rule (baseline),2,182,0.5167
+rule (baseline),2,183,0.5121
+rule (baseline),2,184,0.5175
+rule (baseline),2,185,0.5048
+rule (baseline),2,186,0.5099
+rule (baseline),2,187,0.5029
+rule (baseline),2,188,0.5187
+rule (baseline),2,189,0.5031
+rule (baseline),2,190,0.5257
+rule (baseline),2,191,0.5145
+rule (baseline),2,192,0.5162
+rule (baseline),2,193,0.5108
+rule (baseline),2,194,0.5122
+rule (baseline),2,195,0.5203
+rule (baseline),2,196,0.5191
+rule (baseline),2,197,0.5040
+rule (baseline),2,198,0.5240
+rule (baseline),2,199,0.5076
+rule (baseline),3,0,0.5327
+rule (baseline),3,1,0.5218
+rule (baseline),3,2,0.5256
+rule (baseline),3,3,0.5298
+rule (baseline),3,4,0.5135
+rule (baseline),3,5,0.5237
+rule (baseline),3,6,0.5187
+rule (baseline),3,7,0.5273
+rule (baseline),3,8,0.5144
+rule (baseline),3,9,0.5138
+rule (baseline),3,10,0.5083
+rule (baseline),3,11,0.5248
+rule (baseline),3,12,0.5218
+rule (baseline),3,13,0.6279
+rule (baseline),3,14,0.5168
+rule (baseline),3,15,0.5136
+rule (baseline),3,16,0.5122
+rule (baseline),3,17,0.5116
+rule (baseline),3,18,0.5907
+rule (baseline),3,19,0.5161
+rule (baseline),3,20,0.5168
+rule (baseline),3,21,0.5126
+rule (baseline),3,22,0.5161
+rule (baseline),3,23,0.5135
+rule (baseline),3,24,0.5171
+rule (baseline),3,25,0.5193
+rule (baseline),3,26,0.5340
+rule (baseline),3,27,0.5128
+rule (baseline),3,28,0.5094
+rule (baseline),3,29,0.5135
+rule (baseline),3,30,0.5213
+rule (baseline),3,31,0.5087
+rule (baseline),3,32,0.5183
+rule (baseline),3,33,0.5329
+rule (baseline),3,34,0.5175
+rule (baseline),3,35,0.5125
+rule (baseline),3,36,0.5179
+rule (baseline),3,37,0.5145
+rule (baseline),3,38,0.5156
+rule (baseline),3,39,0.5105
+rule (baseline),3,40,0.5150
+rule (baseline),3,41,0.5304
+rule (baseline),3,42,0.5241
+rule (baseline),3,43,0.5083
+rule (baseline),3,44,0.5220
+rule (baseline),3,45,0.5257
+rule (baseline),3,46,0.5107
+rule (baseline),3,47,0.5150
+rule (baseline),3,48,0.5102
+rule (baseline),3,49,0.5415
+rule (baseline),3,50,0.5185
+rule (baseline),3,51,0.5270
+rule (baseline),3,52,0.5262
+rule (baseline),3,53,0.5218
+rule (baseline),3,54,0.5228
+rule (baseline),3,55,0.5218
+rule (baseline),3,56,0.5309
+rule (baseline),3,57,0.5191
+rule (baseline),3,58,0.5136
+rule (baseline),3,59,0.5103
+rule (baseline),3,60,0.5159
+rule (baseline),3,61,0.5149
+rule (baseline),3,62,0.5163
+rule (baseline),3,63,0.5174
+rule (baseline),3,64,0.5240
+rule (baseline),3,65,0.5168
+rule (baseline),3,66,0.5137
+rule (baseline),3,67,0.5090
+rule (baseline),3,68,0.5188
+rule (baseline),3,69,0.5067
+rule (baseline),3,70,0.5118
+rule (baseline),3,71,0.5170
+rule (baseline),3,72,0.5339
+rule (baseline),3,73,0.5214
+rule (baseline),3,74,0.5196
+rule (baseline),3,75,0.5206
+rule (baseline),3,76,0.5172
+rule (baseline),3,77,0.5237
+rule (baseline),3,78,0.5281
+rule (baseline),3,79,0.5537
+rule (baseline),3,80,0.5075
+rule (baseline),3,81,0.5053
+rule (baseline),3,82,0.5148
+rule (baseline),3,83,0.5038
+rule (baseline),3,84,0.4975
+rule (baseline),3,85,0.4993
+rule (baseline),3,86,0.5040
+rule (baseline),3,87,0.5133
+rule (baseline),3,88,0.5011
+rule (baseline),3,89,0.5019
+rule (baseline),3,90,0.4984
+rule (baseline),3,91,0.5137
+rule (baseline),3,92,0.5090
+rule (baseline),3,93,0.5086
+rule (baseline),3,94,0.5084
+rule (baseline),3,95,0.5116
+rule (baseline),3,96,0.5120
+rule (baseline),3,97,0.4946
+rule (baseline),3,98,0.5032
+rule (baseline),3,99,0.4963
+rule (baseline),3,100,0.5079
+rule (baseline),3,101,0.5140
+rule (baseline),3,102,0.5058
+rule (baseline),3,103,0.5912
+rule (baseline),3,104,0.4993
+rule (baseline),3,105,0.4992
+rule (baseline),3,106,0.4985
+rule (baseline),3,107,0.4989
+rule (baseline),3,108,0.5021
+rule (baseline),3,109,0.5340
+rule (baseline),3,110,0.5571
+rule (baseline),3,111,0.5111
+rule (baseline),3,112,0.4998
+rule (baseline),3,113,0.5025
+rule (baseline),3,114,0.4994
+rule (baseline),3,115,0.5126
+rule (baseline),3,116,0.6506
+rule (baseline),3,117,0.5632
+rule (baseline),3,118,0.6013
+rule (baseline),3,119,0.5490
+rule (baseline),3,120,0.5235
+rule (baseline),3,121,0.5048
+rule (baseline),3,122,0.5307
+rule (baseline),3,123,0.5621
+rule (baseline),3,124,0.5015
+rule (baseline),3,125,0.5393
+rule (baseline),3,126,0.4988
+rule (baseline),3,127,0.4980
+rule (baseline),3,128,0.5107
+rule (baseline),3,129,0.5027
+rule (baseline),3,130,0.4927
+rule (baseline),3,131,0.4997
+rule (baseline),3,132,0.6029
+rule (baseline),3,133,0.5328
+rule (baseline),3,134,0.5036
+rule (baseline),3,135,0.5085
+rule (baseline),3,136,0.4992
+rule (baseline),3,137,0.5024
+rule (baseline),3,138,0.5087
+rule (baseline),3,139,0.4979
+rule (baseline),3,140,0.5353
+rule (baseline),3,141,0.5127
+rule (baseline),3,142,0.5057
+rule (baseline),3,143,0.5091
+rule (baseline),3,144,0.5031
+rule (baseline),3,145,0.4980
+rule (baseline),3,146,0.5025
+rule (baseline),3,147,0.5009
+rule (baseline),3,148,0.5290
+rule (baseline),3,149,0.5060
+rule (baseline),3,150,0.5034
+rule (baseline),3,151,0.5035
+rule (baseline),3,152,0.5087
+rule (baseline),3,153,0.5009
+rule (baseline),3,154,0.5057
+rule (baseline),3,155,0.5015
+rule (baseline),3,156,0.5150
+rule (baseline),3,157,0.5240
+rule (baseline),3,158,0.5109
+rule (baseline),3,159,0.5151
+rule (baseline),3,160,0.5032
+rule (baseline),3,161,0.5077
+rule (baseline),3,162,0.5054
+rule (baseline),3,163,0.5056
+rule (baseline),3,164,0.5188
+rule (baseline),3,165,0.5096
+rule (baseline),3,166,0.5009
+rule (baseline),3,167,0.4958
+rule (baseline),3,168,0.4966
+rule (baseline),3,169,0.5173
+rule (baseline),3,170,0.5095
+rule (baseline),3,171,0.5031
+rule (baseline),3,172,0.5087
+rule (baseline),3,173,0.5164
+rule (baseline),3,174,0.5517
+rule (baseline),3,175,0.5182
+rule (baseline),3,176,0.5036
+rule (baseline),3,177,0.4995
+rule (baseline),3,178,0.5046
+rule (baseline),3,179,0.5350
+rule (baseline),3,180,0.5011
+rule (baseline),3,181,0.5227
+rule (baseline),3,182,0.5194
+rule (baseline),3,183,0.5095
+rule (baseline),3,184,0.5183
+rule (baseline),3,185,0.5082
+rule (baseline),3,186,0.5051
+rule (baseline),3,187,0.5203
+rule (baseline),3,188,0.5049
+rule (baseline),3,189,0.5020
+rule (baseline),3,190,0.5160
+rule (baseline),3,191,0.5037
+rule (baseline),3,192,0.5110
+rule (baseline),3,193,0.5162
+rule (baseline),3,194,0.5058
+rule (baseline),3,195,0.5609
+rule (baseline),3,196,0.5115
+rule (baseline),3,197,0.4953
+rule (baseline),3,198,0.5209
+rule (baseline),3,199,0.5125
+tree (trained),1,0,0.5209
+tree (trained),1,1,0.5151
+tree (trained),1,2,0.5147
+tree (trained),1,3,0.5214
+tree (trained),1,4,0.5424
+tree (trained),1,5,0.5276
+tree (trained),1,6,0.5135
+tree (trained),1,7,0.5094
+tree (trained),1,8,0.5085
+tree (trained),1,9,0.5192
+tree (trained),1,10,0.5107
+tree (trained),1,11,0.5169
+tree (trained),1,12,0.5170
+tree (trained),1,13,0.5061
+tree (trained),1,14,0.5111
+tree (trained),1,15,0.5094
+tree (trained),1,16,0.5084
+tree (trained),1,17,0.5095
+tree (trained),1,18,0.5065
+tree (trained),1,19,0.5201
+tree (trained),1,20,0.5109
+tree (trained),1,21,0.5235
+tree (trained),1,22,0.5147
+tree (trained),1,23,0.5117
+tree (trained),1,24,0.5136
+tree (trained),1,25,0.5203
+tree (trained),1,26,0.5114
+tree (trained),1,27,0.5387
+tree (trained),1,28,0.5252
+tree (trained),1,29,0.5169
+tree (trained),1,30,0.5279
+tree (trained),1,31,0.5147
+tree (trained),1,32,0.5183
+tree (trained),1,33,0.5250
+tree (trained),1,34,0.5311
+tree (trained),1,35,0.5215
+tree (trained),1,36,0.5202
+tree (trained),1,37,0.5138
+tree (trained),1,38,0.5275
+tree (trained),1,39,0.5145
+tree (trained),1,40,0.5161
+tree (trained),1,41,0.5296
+tree (trained),1,42,0.5333
+tree (trained),1,43,0.5266
+tree (trained),1,44,0.5256
+tree (trained),1,45,0.5216
+tree (trained),1,46,0.5125
+tree (trained),1,47,0.5180
+tree (trained),1,48,0.5156
+tree (trained),1,49,0.5388
+tree (trained),1,50,0.5297
+tree (trained),1,51,0.5295
+tree (trained),1,52,0.5309
+tree (trained),1,53,0.5216
+tree (trained),1,54,0.5316
+tree (trained),1,55,0.5299
+tree (trained),1,56,0.5259
+tree (trained),1,57,0.5383
+tree (trained),1,58,0.5162
+tree (trained),1,59,0.5179
+tree (trained),1,60,0.5162
+tree (trained),1,61,0.5196
+tree (trained),1,62,0.5207
+tree (trained),1,63,0.5136
+tree (trained),1,64,0.5141
+tree (trained),1,65,0.5295
+tree (trained),1,66,0.5224
+tree (trained),1,67,0.5203
+tree (trained),1,68,0.5236
+tree (trained),1,69,0.5147
+tree (trained),1,70,0.5173
+tree (trained),1,71,0.5279
+tree (trained),1,72,0.5338
+tree (trained),1,73,0.5194
+tree (trained),1,74,0.5319
+tree (trained),1,75,0.5251
+tree (trained),1,76,0.5217
+tree (trained),1,77,0.5216
+tree (trained),1,78,0.5294
+tree (trained),1,79,0.5278
+tree (trained),1,80,0.5194
+tree (trained),1,81,0.5059
+tree (trained),1,82,0.5098
+tree (trained),1,83,0.5141
+tree (trained),1,84,0.5167
+tree (trained),1,85,0.5037
+tree (trained),1,86,0.5018
+tree (trained),1,87,0.5028
+tree (trained),1,88,0.5159
+tree (trained),1,89,0.5000
+tree (trained),1,90,0.5040
+tree (trained),1,91,0.5100
+tree (trained),1,92,0.5060
+tree (trained),1,93,0.5024
+tree (trained),1,94,0.5044
+tree (trained),1,95,0.5043
+tree (trained),1,96,0.5209
+tree (trained),1,97,0.5075
+tree (trained),1,98,0.5133
+tree (trained),1,99,0.5011
+tree (trained),1,100,0.5040
+tree (trained),1,101,0.5197
+tree (trained),1,102,0.5052
+tree (trained),1,103,0.5405
+tree (trained),1,104,0.5022
+tree (trained),1,105,0.5081
+tree (trained),1,106,0.5155
+tree (trained),1,107,0.5078
+tree (trained),1,108,0.5223
+tree (trained),1,109,0.5133
+tree (trained),1,110,0.5074
+tree (trained),1,111,0.5167
+tree (trained),1,112,0.5030
+tree (trained),1,113,0.5038
+tree (trained),1,114,0.5054
+tree (trained),1,115,0.5036
+tree (trained),1,116,0.5080
+tree (trained),1,117,0.5147
+tree (trained),1,118,0.5114
+tree (trained),1,119,0.5306
+tree (trained),1,120,0.5091
+tree (trained),1,121,0.5082
+tree (trained),1,122,0.5073
+tree (trained),1,123,0.5081
+tree (trained),1,124,0.4969
+tree (trained),1,125,0.4999
+tree (trained),1,126,0.5077
+tree (trained),1,127,0.5172
+tree (trained),1,128,0.5122
+tree (trained),1,129,0.5009
+tree (trained),1,130,0.5005
+tree (trained),1,131,0.5041
+tree (trained),1,132,0.5012
+tree (trained),1,133,0.4958
+tree (trained),1,134,0.4952
+tree (trained),1,135,0.5181
+tree (trained),1,136,0.5068
+tree (trained),1,137,0.5002
+tree (trained),1,138,0.5075
+tree (trained),1,139,0.4990
+tree (trained),1,140,0.5267
+tree (trained),1,141,0.5065
+tree (trained),1,142,0.5262
+tree (trained),1,143,0.5073
+tree (trained),1,144,0.5034
+tree (trained),1,145,0.5031
+tree (trained),1,146,0.5041
+tree (trained),1,147,0.5017
+tree (trained),1,148,0.5258
+tree (trained),1,149,0.5135
+tree (trained),1,150,0.5257
+tree (trained),1,151,0.5140
+tree (trained),1,152,0.5101
+tree (trained),1,153,0.5109
+tree (trained),1,154,0.5064
+tree (trained),1,155,0.5010
+tree (trained),1,156,0.5072
+tree (trained),1,157,0.5221
+tree (trained),1,158,0.5252
+tree (trained),1,159,0.5167
+tree (trained),1,160,0.5053
+tree (trained),1,161,0.5150
+tree (trained),1,162,0.5099
+tree (trained),1,163,0.5050
+tree (trained),1,164,0.5122
+tree (trained),1,165,0.5089
+tree (trained),1,166,0.5158
+tree (trained),1,167,0.5030
+tree (trained),1,168,0.5047
+tree (trained),1,169,0.5245
+tree (trained),1,170,0.5148
+tree (trained),1,171,0.5093
+tree (trained),1,172,0.5059
+tree (trained),1,173,0.5201
+tree (trained),1,174,0.5100
+tree (trained),1,175,0.5078
+tree (trained),1,176,0.5093
+tree (trained),1,177,0.5057
+tree (trained),1,178,0.5024
+tree (trained),1,179,0.4999
+tree (trained),1,180,0.4997
+tree (trained),1,181,0.5271
+tree (trained),1,182,0.5084
+tree (trained),1,183,0.5114
+tree (trained),1,184,0.5186
+tree (trained),1,185,0.4985
+tree (trained),1,186,0.5093
+tree (trained),1,187,0.5049
+tree (trained),1,188,0.5097
+tree (trained),1,189,0.5138
+tree (trained),1,190,0.5137
+tree (trained),1,191,0.5113
+tree (trained),1,192,0.5102
+tree (trained),1,193,0.5047
+tree (trained),1,194,0.5032
+tree (trained),1,195,0.5052
+tree (trained),1,196,0.5095
+tree (trained),1,197,0.5203
+tree (trained),1,198,0.5208
+tree (trained),1,199,0.5045
+tree (trained),2,0,0.5348
+tree (trained),2,1,0.5195
+tree (trained),2,2,0.5234
+tree (trained),2,3,0.5179
+tree (trained),2,4,0.5263
+tree (trained),2,5,0.5197
+tree (trained),2,6,0.5242
+tree (trained),2,7,0.5240
+tree (trained),2,8,0.5052
+tree (trained),2,9,0.5111
+tree (trained),2,10,0.5134
+tree (trained),2,11,0.5146
+tree (trained),2,12,0.5308
+tree (trained),2,13,0.5135
+tree (trained),2,14,0.5212
+tree (trained),2,15,0.5146
+tree (trained),2,16,0.5079
+tree (trained),2,17,0.5123
+tree (trained),2,18,0.5200
+tree (trained),2,19,0.5162
+tree (trained),2,20,0.5294
+tree (trained),2,21,0.5139
+tree (trained),2,22,0.5194
+tree (trained),2,23,0.5130
+tree (trained),2,24,0.5469
+tree (trained),2,25,0.5188
+tree (trained),2,26,0.5187
+tree (trained),2,27,0.5377
+tree (trained),2,28,0.5160
+tree (trained),2,29,0.5275
+tree (trained),2,30,0.7428
+tree (trained),2,31,0.7937
+tree (trained),2,32,0.7749
+tree (trained),2,33,0.6170
+tree (trained),2,34,0.5358
+tree (trained),2,35,0.5162
+tree (trained),2,36,0.5214
+tree (trained),2,37,0.5165
+tree (trained),2,38,0.5197
+tree (trained),2,39,0.5154
+tree (trained),2,40,0.5193
+tree (trained),2,41,0.5619
+tree (trained),2,42,0.5244
+tree (trained),2,43,0.5142
+tree (trained),2,44,0.5334
+tree (trained),2,45,0.5263
+tree (trained),2,46,0.5210
+tree (trained),2,47,0.5193
+tree (trained),2,48,0.5388
+tree (trained),2,49,0.5233
+tree (trained),2,50,0.5195
+tree (trained),2,51,0.5275
+tree (trained),2,52,0.5264
+tree (trained),2,53,0.5235
+tree (trained),2,54,0.5233
+tree (trained),2,55,0.5174
+tree (trained),2,56,0.5706
+tree (trained),2,57,0.5240
+tree (trained),2,58,0.5221
+tree (trained),2,59,0.5205
+tree (trained),2,60,0.5151
+tree (trained),2,61,0.5137
+tree (trained),2,62,0.5211
+tree (trained),2,63,0.5178
+tree (trained),2,64,0.5281
+tree (trained),2,65,0.5184
+tree (trained),2,66,0.5220
+tree (trained),2,67,0.5222
+tree (trained),2,68,0.5244
+tree (trained),2,69,0.5159
+tree (trained),2,70,0.5135
+tree (trained),2,71,0.5372
+tree (trained),2,72,0.5200
+tree (trained),2,73,0.5125
+tree (trained),2,74,0.5407
+tree (trained),2,75,0.5481
+tree (trained),2,76,0.6000
+tree (trained),2,77,0.5784
+tree (trained),2,78,0.6215
+tree (trained),2,79,0.5640
+tree (trained),2,80,0.5706
+tree (trained),2,81,0.5802
+tree (trained),2,82,0.5492
+tree (trained),2,83,0.5265
+tree (trained),2,84,0.5622
+tree (trained),2,85,0.5947
+tree (trained),2,86,0.5538
+tree (trained),2,87,0.5416
+tree (trained),2,88,0.5570
+tree (trained),2,89,0.5480
+tree (trained),2,90,0.5493
+tree (trained),2,91,0.5923
+tree (trained),2,92,0.6562
+tree (trained),2,93,0.5346
+tree (trained),2,94,0.5436
+tree (trained),2,95,0.5479
+tree (trained),2,96,0.5295
+tree (trained),2,97,0.5393
+tree (trained),2,98,0.5612
+tree (trained),2,99,0.6165
+tree (trained),2,100,0.5394
+tree (trained),2,101,0.5320
+tree (trained),2,102,0.5079
+tree (trained),2,103,0.5203
+tree (trained),2,104,0.5065
+tree (trained),2,105,0.5131
+tree (trained),2,106,0.5102
+tree (trained),2,107,0.5626
+tree (trained),2,108,0.5133
+tree (trained),2,109,0.5224
+tree (trained),2,110,0.5144
+tree (trained),2,111,0.5091
+tree (trained),2,112,0.5217
+tree (trained),2,113,0.5247
+tree (trained),2,114,0.5527
+tree (trained),2,115,0.5230
+tree (trained),2,116,0.5098
+tree (trained),2,117,0.5299
+tree (trained),2,118,0.5178
+tree (trained),2,119,0.5317
+tree (trained),2,120,0.5222
+tree (trained),2,121,0.5193
+tree (trained),2,122,0.5641
+tree (trained),2,123,0.5104
+tree (trained),2,124,0.5114
+tree (trained),2,125,0.5100
+tree (trained),2,126,0.5163
+tree (trained),2,127,0.6786
+tree (trained),2,128,0.5957
+tree (trained),2,129,0.6061
+tree (trained),2,130,0.5300
+tree (trained),2,131,0.5206
+tree (trained),2,132,0.5405
+tree (trained),2,133,0.5334
+tree (trained),2,134,0.5553
+tree (trained),2,135,0.5432
+tree (trained),2,136,0.6149
+tree (trained),2,137,0.5657
+tree (trained),2,138,0.5908
+tree (trained),2,139,0.6074
+tree (trained),2,140,0.6719
+tree (trained),2,141,0.5987
+tree (trained),2,142,0.5657
+tree (trained),2,143,0.5495
+tree (trained),2,144,0.5447
+tree (trained),2,145,0.5487
+tree (trained),2,146,0.5295
+tree (trained),2,147,0.5334
+tree (trained),2,148,0.5612
+tree (trained),2,149,0.5537
+tree (trained),2,150,0.5844
+tree (trained),2,151,0.5603
+tree (trained),2,152,0.5498
+tree (trained),2,153,0.5349
+tree (trained),2,154,0.5268
+tree (trained),2,155,0.5506
+tree (trained),2,156,0.5476
+tree (trained),2,157,0.6281
+tree (trained),2,158,0.5575
+tree (trained),2,159,0.5397
+tree (trained),2,160,0.5487
+tree (trained),2,161,0.5674
+tree (trained),2,162,0.5572
+tree (trained),2,163,0.5390
+tree (trained),2,164,0.5660
+tree (trained),2,165,0.5138
+tree (trained),2,166,0.5027
+tree (trained),2,167,0.5095
+tree (trained),2,168,0.5096
+tree (trained),2,169,0.5262
+tree (trained),2,170,0.5190
+tree (trained),2,171,0.5427
+tree (trained),2,172,0.5109
+tree (trained),2,173,0.5108
+tree (trained),2,174,0.5064
+tree (trained),2,175,0.5114
+tree (trained),2,176,0.5025
+tree (trained),2,177,0.5057
+tree (trained),2,178,0.5120
+tree (trained),2,179,0.5171
+tree (trained),2,180,0.5153
+tree (trained),2,181,0.5250
+tree (trained),2,182,0.5169
+tree (trained),2,183,0.5155
+tree (trained),2,184,0.5219
+tree (trained),2,185,0.5046
+tree (trained),2,186,0.5076
+tree (trained),2,187,0.5296
+tree (trained),2,188,0.5047
+tree (trained),2,189,0.5072
+tree (trained),2,190,0.5268
+tree (trained),2,191,0.5116
+tree (trained),2,192,0.5126
+tree (trained),2,193,0.5175
+tree (trained),2,194,0.5087
+tree (trained),2,195,0.5289
+tree (trained),2,196,0.5101
+tree (trained),2,197,0.5061
+tree (trained),2,198,0.5284
+tree (trained),2,199,0.5118
+tree (trained),3,0,0.5422
+tree (trained),3,1,0.5295
+tree (trained),3,2,0.5390
+tree (trained),3,3,0.5222
+tree (trained),3,4,0.5134
+tree (trained),3,5,0.5192
+tree (trained),3,6,0.5155
+tree (trained),3,7,0.5277
+tree (trained),3,8,0.5106
+tree (trained),3,9,0.5096
+tree (trained),3,10,0.5268
+tree (trained),3,11,0.5166
+tree (trained),3,12,0.5157
+tree (trained),3,13,0.5099
+tree (trained),3,14,0.5166
+tree (trained),3,15,0.5185
+tree (trained),3,16,0.5211
+tree (trained),3,17,0.5300
+tree (trained),3,18,0.5254
+tree (trained),3,19,0.5097
+tree (trained),3,20,0.5106
+tree (trained),3,21,0.5168
+tree (trained),3,22,0.5188
+tree (trained),3,23,0.5152
+tree (trained),3,24,0.5148
+tree (trained),3,25,0.5266
+tree (trained),3,26,0.5130
+tree (trained),3,27,0.5188
+tree (trained),3,28,0.5163
+tree (trained),3,29,0.5157
+tree (trained),3,30,0.5341
+tree (trained),3,31,0.5177
+tree (trained),3,32,0.5289
+tree (trained),3,33,0.5383
+tree (trained),3,34,0.5200
+tree (trained),3,35,0.5104
+tree (trained),3,36,0.5224
+tree (trained),3,37,0.5140
+tree (trained),3,38,0.5130
+tree (trained),3,39,0.5085
+tree (trained),3,40,0.5344
+tree (trained),3,41,0.5353
+tree (trained),3,42,0.5272
+tree (trained),3,43,0.5119
+tree (trained),3,44,0.5225
+tree (trained),3,45,0.5127
+tree (trained),3,46,0.5160
+tree (trained),3,47,0.5200
+tree (trained),3,48,0.5259
+tree (trained),3,49,0.5259
+tree (trained),3,50,0.5262
+tree (trained),3,51,0.5218
+tree (trained),3,52,0.5283
+tree (trained),3,53,0.5254
+tree (trained),3,54,0.5319
+tree (trained),3,55,0.5343
+tree (trained),3,56,0.5237
+tree (trained),3,57,0.5300
+tree (trained),3,58,0.5194
+tree (trained),3,59,0.5140
+tree (trained),3,60,0.5190
+tree (trained),3,61,0.5212
+tree (trained),3,62,0.5216
+tree (trained),3,63,0.5260
+tree (trained),3,64,0.5167
+tree (trained),3,65,0.5136
+tree (trained),3,66,0.5115
+tree (trained),3,67,0.5231
+tree (trained),3,68,0.5290
+tree (trained),3,69,0.5153
+tree (trained),3,70,0.5166
+tree (trained),3,71,0.5344
+tree (trained),3,72,0.5244
+tree (trained),3,73,0.5218
+tree (trained),3,74,0.5289
+tree (trained),3,75,0.5274
+tree (trained),3,76,0.5248
+tree (trained),3,77,0.5198
+tree (trained),3,78,0.5399
+tree (trained),3,79,0.5184
+tree (trained),3,80,0.5070
+tree (trained),3,81,0.5078
+tree (trained),3,82,0.5136
+tree (trained),3,83,0.5049
+tree (trained),3,84,0.5029
+tree (trained),3,85,0.5092
+tree (trained),3,86,0.5175
+tree (trained),3,87,0.5064
+tree (trained),3,88,0.5047
+tree (trained),3,89,0.5055
+tree (trained),3,90,0.5022
+tree (trained),3,91,0.5136
+tree (trained),3,92,0.5115
+tree (trained),3,93,0.5081
+tree (trained),3,94,0.5237
+tree (trained),3,95,0.5114
+tree (trained),3,96,0.5083
+tree (trained),3,97,0.5017
+tree (trained),3,98,0.5118
+tree (trained),3,99,0.5119
+tree (trained),3,100,0.5089
+tree (trained),3,101,0.5216
+tree (trained),3,102,0.5098
+tree (trained),3,103,0.5169
+tree (trained),3,104,0.5065
+tree (trained),3,105,0.5060
+tree (trained),3,106,0.5083
+tree (trained),3,107,0.5045
+tree (trained),3,108,0.5061
+tree (trained),3,109,0.5245
+tree (trained),3,110,0.5015
+tree (trained),3,111,0.5088
+tree (trained),3,112,0.5108
+tree (trained),3,113,0.5140
+tree (trained),3,114,0.5002
+tree (trained),3,115,0.5063
+tree (trained),3,116,0.5044
+tree (trained),3,117,0.5299
+tree (trained),3,118,0.5123
+tree (trained),3,119,0.5125
+tree (trained),3,120,0.5128
+tree (trained),3,121,0.5205
+tree (trained),3,122,0.5071
+tree (trained),3,123,0.5083
+tree (trained),3,124,0.5082
+tree (trained),3,125,0.5264
+tree (trained),3,126,0.5042
+tree (trained),3,127,0.5102
+tree (trained),3,128,0.5160
+tree (trained),3,129,0.5047
+tree (trained),3,130,0.4996
+tree (trained),3,131,0.5019
+tree (trained),3,132,0.5063
+tree (trained),3,133,0.5213
+tree (trained),3,134,0.5014
+tree (trained),3,135,0.5076
+tree (trained),3,136,0.5020
+tree (trained),3,137,0.5072
+tree (trained),3,138,0.5065
+tree (trained),3,139,0.4999
+tree (trained),3,140,0.5404
+tree (trained),3,141,0.5144
+tree (trained),3,142,0.5152
+tree (trained),3,143,0.5186
+tree (trained),3,144,0.5121
+tree (trained),3,145,0.5220
+tree (trained),3,146,0.5042
+tree (trained),3,147,0.5076
+tree (trained),3,148,0.5423
+tree (trained),3,149,0.5116
+tree (trained),3,150,0.5210
+tree (trained),3,151,0.5188
+tree (trained),3,152,0.5143
+tree (trained),3,153,0.5138
+tree (trained),3,154,0.5059
+tree (trained),3,155,0.5167
+tree (trained),3,156,0.5177
+tree (trained),3,157,0.5176
+tree (trained),3,158,0.5236
+tree (trained),3,159,0.5228
+tree (trained),3,160,0.5163
+tree (trained),3,161,0.5175
+tree (trained),3,162,0.5109
+tree (trained),3,163,0.5316
+tree (trained),3,164,0.5251
+tree (trained),3,165,0.5074
+tree (trained),3,166,0.5068
+tree (trained),3,167,0.5056
+tree (trained),3,168,0.5056
+tree (trained),3,169,0.5302
+tree (trained),3,170,0.5158
+tree (trained),3,171,0.5242
+tree (trained),3,172,0.5062
+tree (trained),3,173,0.5097
+tree (trained),3,174,0.5099
+tree (trained),3,175,0.5042
+tree (trained),3,176,0.5031
+tree (trained),3,177,0.5035
+tree (trained),3,178,0.5073
+tree (trained),3,179,0.5190
+tree (trained),3,180,0.5134
+tree (trained),3,181,0.5166
+tree (trained),3,182,0.5217
+tree (trained),3,183,0.5185
+tree (trained),3,184,0.5272
+tree (trained),3,185,0.5057
+tree (trained),3,186,0.5086
+tree (trained),3,187,0.5258
+tree (trained),3,188,0.5054
+tree (trained),3,189,0.5080
+tree (trained),3,190,0.5221
+tree (trained),3,191,0.5180
+tree (trained),3,192,0.5138
+tree (trained),3,193,0.5150
+tree (trained),3,194,0.5180
+tree (trained),3,195,0.5170
+tree (trained),3,196,0.5140
+tree (trained),3,197,0.5080
+tree (trained),3,198,0.5263
+tree (trained),3,199,0.5189
+reduced tree (optimised),1,0,0.5232
+reduced tree (optimised),1,1,0.5221
+reduced tree (optimised),1,2,0.5167
+reduced tree (optimised),1,3,0.5320
+reduced tree (optimised),1,4,0.5223
+reduced tree (optimised),1,5,0.5214
+reduced tree (optimised),1,6,0.5158
+reduced tree (optimised),1,7,0.5063
+reduced tree (optimised),1,8,0.5121
+reduced tree (optimised),1,9,0.5123
+reduced tree (optimised),1,10,0.5107
+reduced tree (optimised),1,11,0.5274
+reduced tree (optimised),1,12,0.5153
+reduced tree (optimised),1,13,0.5149
+reduced tree (optimised),1,14,0.5284
+reduced tree (optimised),1,15,0.5186
+reduced tree (optimised),1,16,0.5102
+reduced tree (optimised),1,17,0.5181
+reduced tree (optimised),1,18,0.5289
+reduced tree (optimised),1,19,0.5108
+reduced tree (optimised),1,20,0.5178
+reduced tree (optimised),1,21,0.5206
+reduced tree (optimised),1,22,0.5211
+reduced tree (optimised),1,23,0.5238
+reduced tree (optimised),1,24,0.5232
+reduced tree (optimised),1,25,0.5208
+reduced tree (optimised),1,26,0.5316
+reduced tree (optimised),1,27,0.5250
+reduced tree (optimised),1,28,0.5325
+reduced tree (optimised),1,29,0.5176
+reduced tree (optimised),1,30,0.5334
+reduced tree (optimised),1,31,0.5217
+reduced tree (optimised),1,32,0.5299
+reduced tree (optimised),1,33,0.5275
+reduced tree (optimised),1,34,0.5454
+reduced tree (optimised),1,35,0.5175
+reduced tree (optimised),1,36,0.5249
+reduced tree (optimised),1,37,0.5223
+reduced tree (optimised),1,38,0.5221
+reduced tree (optimised),1,39,0.5197
+reduced tree (optimised),1,40,0.5212
+reduced tree (optimised),1,41,0.5480
+reduced tree (optimised),1,42,0.5303
+reduced tree (optimised),1,43,0.5244
+reduced tree (optimised),1,44,0.5285
+reduced tree (optimised),1,45,0.5227
+reduced tree (optimised),1,46,0.5248
+reduced tree (optimised),1,47,0.5249
+reduced tree (optimised),1,48,0.5280
+reduced tree (optimised),1,49,0.5414
+reduced tree (optimised),1,50,0.5195
+reduced tree (optimised),1,51,0.5256
+reduced tree (optimised),1,52,0.5299
+reduced tree (optimised),1,53,0.5284
+reduced tree (optimised),1,54,0.5311
+reduced tree (optimised),1,55,0.5236
+reduced tree (optimised),1,56,0.5348
+reduced tree (optimised),1,57,0.5298
+reduced tree (optimised),1,58,0.5242
+reduced tree (optimised),1,59,0.5286
+reduced tree (optimised),1,60,0.5280
+reduced tree (optimised),1,61,0.5172
+reduced tree (optimised),1,62,0.5250
+reduced tree (optimised),1,63,0.5233
+reduced tree (optimised),1,64,0.5432
+reduced tree (optimised),1,65,0.5235
+reduced tree (optimised),1,66,0.5197
+reduced tree (optimised),1,67,0.5235
+reduced tree (optimised),1,68,0.5334
+reduced tree (optimised),1,69,0.5207
+reduced tree (optimised),1,70,0.5216
+reduced tree (optimised),1,71,0.5407
+reduced tree (optimised),1,72,0.5246
+reduced tree (optimised),1,73,0.5190
+reduced tree (optimised),1,74,0.5436
+reduced tree (optimised),1,75,0.5280
+reduced tree (optimised),1,76,0.5277
+reduced tree (optimised),1,77,0.5375
+reduced tree (optimised),1,78,0.5319
+reduced tree (optimised),1,79,0.5415
+reduced tree (optimised),1,80,0.5185
+reduced tree (optimised),1,81,0.5150
+reduced tree (optimised),1,82,0.5170
+reduced tree (optimised),1,83,0.5112
+reduced tree (optimised),1,84,0.5062
+reduced tree (optimised),1,85,0.5092
+reduced tree (optimised),1,86,0.5175
+reduced tree (optimised),1,87,0.5113
+reduced tree (optimised),1,88,0.5130
+reduced tree (optimised),1,89,0.5055
+reduced tree (optimised),1,90,0.5072
+reduced tree (optimised),1,91,0.5218
+reduced tree (optimised),1,92,0.5139
+reduced tree (optimised),1,93,0.5120
+reduced tree (optimised),1,94,0.5245
+reduced tree (optimised),1,95,0.5070
+reduced tree (optimised),1,96,0.5127
+reduced tree (optimised),1,97,0.5087
+reduced tree (optimised),1,98,0.5158
+reduced tree (optimised),1,99,0.5167
+reduced tree (optimised),1,100,0.5126
+reduced tree (optimised),1,101,0.5229
+reduced tree (optimised),1,102,0.5347
+reduced tree (optimised),1,103,0.5192
+reduced tree (optimised),1,104,0.5107
+reduced tree (optimised),1,105,0.5099
+reduced tree (optimised),1,106,0.5138
+reduced tree (optimised),1,107,0.5123
+reduced tree (optimised),1,108,0.5170
+reduced tree (optimised),1,109,0.5177
+reduced tree (optimised),1,110,0.5195
+reduced tree (optimised),1,111,0.5070
+reduced tree (optimised),1,112,0.5033
+reduced tree (optimised),1,113,0.5150
+reduced tree (optimised),1,114,0.5068
+reduced tree (optimised),1,115,0.5074
+reduced tree (optimised),1,116,0.5128
+reduced tree (optimised),1,117,0.5313
+reduced tree (optimised),1,118,0.5205
+reduced tree (optimised),1,119,0.5216
+reduced tree (optimised),1,120,0.5149
+reduced tree (optimised),1,121,0.5099
+reduced tree (optimised),1,122,0.5081
+reduced tree (optimised),1,123,0.5087
+reduced tree (optimised),1,124,0.5048
+reduced tree (optimised),1,125,0.5209
+reduced tree (optimised),1,126,0.5082
+reduced tree (optimised),1,127,0.5074
+reduced tree (optimised),1,128,0.5234
+reduced tree (optimised),1,129,0.5147
+reduced tree (optimised),1,130,0.5057
+reduced tree (optimised),1,131,0.5098
+reduced tree (optimised),1,132,0.5123
+reduced tree (optimised),1,133,0.5156
+reduced tree (optimised),1,134,0.5051
+reduced tree (optimised),1,135,0.5099
+reduced tree (optimised),1,136,0.5113
+reduced tree (optimised),1,137,0.5057
+reduced tree (optimised),1,138,0.5068
+reduced tree (optimised),1,139,0.5038
+reduced tree (optimised),1,140,0.5335
+reduced tree (optimised),1,141,0.5298
+reduced tree (optimised),1,142,0.5217
+reduced tree (optimised),1,143,0.5168
+reduced tree (optimised),1,144,0.5123
+reduced tree (optimised),1,145,0.5103
+reduced tree (optimised),1,146,0.5071
+reduced tree (optimised),1,147,0.5153
+reduced tree (optimised),1,148,0.5453
+reduced tree (optimised),1,149,0.5214
+reduced tree (optimised),1,150,0.5227
+reduced tree (optimised),1,151,0.5213
+reduced tree (optimised),1,152,0.5214
+reduced tree (optimised),1,153,0.5140
+reduced tree (optimised),1,154,0.5103
+reduced tree (optimised),1,155,0.5228
+reduced tree (optimised),1,156,0.5297
+reduced tree (optimised),1,157,0.5305
+reduced tree (optimised),1,158,0.5223
+reduced tree (optimised),1,159,0.5341
+reduced tree (optimised),1,160,0.5221
+reduced tree (optimised),1,161,0.5296
+reduced tree (optimised),1,162,0.5197
+reduced tree (optimised),1,163,0.5377
+reduced tree (optimised),1,164,0.5203
+reduced tree (optimised),1,165,0.5242
+reduced tree (optimised),1,166,0.5104
+reduced tree (optimised),1,167,0.5114
+reduced tree (optimised),1,168,0.5154
+reduced tree (optimised),1,169,0.5329
+reduced tree (optimised),1,170,0.5285
+reduced tree (optimised),1,171,0.5332
+reduced tree (optimised),1,172,0.5121
+reduced tree (optimised),1,173,0.5165
+reduced tree (optimised),1,174,0.5167
+reduced tree (optimised),1,175,0.5172
+reduced tree (optimised),1,176,0.5114
+reduced tree (optimised),1,177,0.5172
+reduced tree (optimised),1,178,0.5192
+reduced tree (optimised),1,179,0.5240
+reduced tree (optimised),1,180,0.5157
+reduced tree (optimised),1,181,0.5253
+reduced tree (optimised),1,182,0.5254
+reduced tree (optimised),1,183,0.5271
+reduced tree (optimised),1,184,0.5313
+reduced tree (optimised),1,185,0.5133
+reduced tree (optimised),1,186,0.5257
+reduced tree (optimised),1,187,0.5146
+reduced tree (optimised),1,188,0.5072
+reduced tree (optimised),1,189,0.5178
+reduced tree (optimised),1,190,0.5324
+reduced tree (optimised),1,191,0.5180
+reduced tree (optimised),1,192,0.5194
+reduced tree (optimised),1,193,0.5148
+reduced tree (optimised),1,194,0.5349
+reduced tree (optimised),1,195,0.5218
+reduced tree (optimised),1,196,0.5176
+reduced tree (optimised),1,197,0.5123
+reduced tree (optimised),1,198,0.5281
+reduced tree (optimised),1,199,0.5199
+reduced tree (optimised),2,0,0.5469
+reduced tree (optimised),2,1,0.5342
+reduced tree (optimised),2,2,0.5264
+reduced tree (optimised),2,3,0.5238
+reduced tree (optimised),2,4,0.5191
+reduced tree (optimised),2,5,0.5282
+reduced tree (optimised),2,6,0.5193
+reduced tree (optimised),2,7,0.5288
+reduced tree (optimised),2,8,0.5194
+reduced tree (optimised),2,9,0.5314
+reduced tree (optimised),2,10,0.5173
+reduced tree (optimised),2,11,0.5232
+reduced tree (optimised),2,12,0.5202
+reduced tree (optimised),2,13,0.5125
+reduced tree (optimised),2,14,0.5250
+reduced tree (optimised),2,15,0.5202
+reduced tree (optimised),2,16,0.5307
+reduced tree (optimised),2,17,0.5208
+reduced tree (optimised),2,18,0.5320
+reduced tree (optimised),2,19,0.5186
+reduced tree (optimised),2,20,0.5155
+reduced tree (optimised),2,21,0.5170
+reduced tree (optimised),2,22,0.5188
+reduced tree (optimised),2,23,0.5190
+reduced tree (optimised),2,24,0.5424
+reduced tree (optimised),2,25,0.5223
+reduced tree (optimised),2,26,0.5266
+reduced tree (optimised),2,27,0.5196
+reduced tree (optimised),2,28,0.5185
+reduced tree (optimised),2,29,0.5246
+reduced tree (optimised),2,30,0.5308
+reduced tree (optimised),2,31,0.5231
+reduced tree (optimised),2,32,0.5397
+reduced tree (optimised),2,33,0.5265
+reduced tree (optimised),2,34,0.5144
+reduced tree (optimised),2,35,0.5274
+reduced tree (optimised),2,36,0.5183
+reduced tree (optimised),2,37,0.5207
+reduced tree (optimised),2,38,0.5181
+reduced tree (optimised),2,39,0.5395
+reduced tree (optimised),2,40,0.5198
+reduced tree (optimised),2,41,0.5381
+reduced tree (optimised),2,42,0.5262
+reduced tree (optimised),2,43,0.5187
+reduced tree (optimised),2,44,0.5244
+reduced tree (optimised),2,45,0.5200
+reduced tree (optimised),2,46,0.5233
+reduced tree (optimised),2,47,0.5389
+reduced tree (optimised),2,48,0.5245
+reduced tree (optimised),2,49,0.5360
+reduced tree (optimised),2,50,0.5255
+reduced tree (optimised),2,51,0.5244
+reduced tree (optimised),2,52,0.5313
+reduced tree (optimised),2,53,0.5284
+reduced tree (optimised),2,54,0.5382
+reduced tree (optimised),2,55,0.5314
+reduced tree (optimised),2,56,0.5282
+reduced tree (optimised),2,57,0.5360
+reduced tree (optimised),2,58,0.5231
+reduced tree (optimised),2,59,0.5246
+reduced tree (optimised),2,60,0.5216
+reduced tree (optimised),2,61,0.5282
+reduced tree (optimised),2,62,0.5392
+reduced tree (optimised),2,63,0.5178
+reduced tree (optimised),2,64,0.5188
+reduced tree (optimised),2,65,0.5212
+reduced tree (optimised),2,66,0.5200
+reduced tree (optimised),2,67,0.5269
+reduced tree (optimised),2,68,0.5238
+reduced tree (optimised),2,69,0.5272
+reduced tree (optimised),2,70,0.5224
+reduced tree (optimised),2,71,0.5220
+reduced tree (optimised),2,72,0.5293
+reduced tree (optimised),2,73,0.5235
+reduced tree (optimised),2,74,0.5393
+reduced tree (optimised),2,75,0.5269
+reduced tree (optimised),2,76,0.5203
+reduced tree (optimised),2,77,0.5413
+reduced tree (optimised),2,78,0.5272
+reduced tree (optimised),2,79,0.5172
+reduced tree (optimised),2,80,0.5088
+reduced tree (optimised),2,81,0.5090
+reduced tree (optimised),2,82,0.5163
+reduced tree (optimised),2,83,0.5055
+reduced tree (optimised),2,84,0.5074
+reduced tree (optimised),2,85,0.5272
+reduced tree (optimised),2,86,0.5148
+reduced tree (optimised),2,87,0.5103
+reduced tree (optimised),2,88,0.5072
+reduced tree (optimised),2,89,0.5067
+reduced tree (optimised),2,90,0.5106
+reduced tree (optimised),2,91,0.5226
+reduced tree (optimised),2,92,0.5263
+reduced tree (optimised),2,93,0.5095
+reduced tree (optimised),2,94,0.5154
+reduced tree (optimised),2,95,0.5078
+reduced tree (optimised),2,96,0.5101
+reduced tree (optimised),2,97,0.5018
+reduced tree (optimised),2,98,0.5144
+reduced tree (optimised),2,99,0.5062
+reduced tree (optimised),2,100,0.5200
+reduced tree (optimised),2,101,0.5173
+reduced tree (optimised),2,102,0.5129
+reduced tree (optimised),2,103,0.5190
+reduced tree (optimised),2,104,0.5040
+reduced tree (optimised),2,105,0.5187
+reduced tree (optimised),2,106,0.5088
+reduced tree (optimised),2,107,0.5077
+reduced tree (optimised),2,108,0.5168
+reduced tree (optimised),2,109,0.5184
+reduced tree (optimised),2,110,0.5080
+reduced tree (optimised),2,111,0.5015
+reduced tree (optimised),2,112,0.5005
+reduced tree (optimised),2,113,0.5185
+reduced tree (optimised),2,114,0.4977
+reduced tree (optimised),2,115,0.5092
+reduced tree (optimised),2,116,0.5249
+reduced tree (optimised),2,117,0.5175
+reduced tree (optimised),2,118,0.5150
+reduced tree (optimised),2,119,0.5281
+reduced tree (optimised),2,120,0.5136
+reduced tree (optimised),2,121,0.5126
+reduced tree (optimised),2,122,0.5153
+reduced tree (optimised),2,123,0.5204
+reduced tree (optimised),2,124,0.5067
+reduced tree (optimised),2,125,0.5062
+reduced tree (optimised),2,126,0.5162
+reduced tree (optimised),2,127,0.5202
+reduced tree (optimised),2,128,0.5172
+reduced tree (optimised),2,129,0.5111
+reduced tree (optimised),2,130,0.4997
+reduced tree (optimised),2,131,0.5173
+reduced tree (optimised),2,132,0.5095
+reduced tree (optimised),2,133,0.5035
+reduced tree (optimised),2,134,0.5009
+reduced tree (optimised),2,135,0.5094
+reduced tree (optimised),2,136,0.5084
+reduced tree (optimised),2,137,0.5068
+reduced tree (optimised),2,138,0.5080
+reduced tree (optimised),2,139,0.5189
+reduced tree (optimised),2,140,0.5274
+reduced tree (optimised),2,141,0.5159
+reduced tree (optimised),2,142,0.5130
+reduced tree (optimised),2,143,0.5090
+reduced tree (optimised),2,144,0.5072
+reduced tree (optimised),2,145,0.5177
+reduced tree (optimised),2,146,0.5039
+reduced tree (optimised),2,147,0.5261
+reduced tree (optimised),2,148,0.5329
+reduced tree (optimised),2,149,0.5131
+reduced tree (optimised),2,150,0.5126
+reduced tree (optimised),2,151,0.5163
+reduced tree (optimised),2,152,0.5146
+reduced tree (optimised),2,153,0.5133
+reduced tree (optimised),2,154,0.5223
+reduced tree (optimised),2,155,0.5114
+reduced tree (optimised),2,156,0.5016
+reduced tree (optimised),2,157,0.5257
+reduced tree (optimised),2,158,0.5248
+reduced tree (optimised),2,159,0.5217
+reduced tree (optimised),2,160,0.5124
+reduced tree (optimised),2,161,0.5268
+reduced tree (optimised),2,162,0.5246
+reduced tree (optimised),2,163,0.5180
+reduced tree (optimised),2,164,0.5161
+reduced tree (optimised),2,165,0.5133
+reduced tree (optimised),2,166,0.5156
+reduced tree (optimised),2,167,0.5205
+reduced tree (optimised),2,168,0.5121
+reduced tree (optimised),2,169,0.5280
+reduced tree (optimised),2,170,0.5256
+reduced tree (optimised),2,171,0.5185
+reduced tree (optimised),2,172,0.5197
+reduced tree (optimised),2,173,0.5198
+reduced tree (optimised),2,174,0.5162
+reduced tree (optimised),2,175,0.5096
+reduced tree (optimised),2,176,0.5201
+reduced tree (optimised),2,177,0.5217
+reduced tree (optimised),2,178,0.5059
+reduced tree (optimised),2,179,0.5096
+reduced tree (optimised),2,180,0.5067
+reduced tree (optimised),2,181,0.5301
+reduced tree (optimised),2,182,0.5208
+reduced tree (optimised),2,183,0.5178
+reduced tree (optimised),2,184,0.5223
+reduced tree (optimised),2,185,0.5257
+reduced tree (optimised),2,186,0.5099
+reduced tree (optimised),2,187,0.5079
+reduced tree (optimised),2,188,0.5067
+reduced tree (optimised),2,189,0.5083
+reduced tree (optimised),2,190,0.5222
+reduced tree (optimised),2,191,0.5117
+reduced tree (optimised),2,192,0.5187
+reduced tree (optimised),2,193,0.5194
+reduced tree (optimised),2,194,0.5145
+reduced tree (optimised),2,195,0.5120
+reduced tree (optimised),2,196,0.5208
+reduced tree (optimised),2,197,0.5067
+reduced tree (optimised),2,198,0.5284
+reduced tree (optimised),2,199,0.5086
+reduced tree (optimised),3,0,0.5401
+reduced tree (optimised),3,1,0.5270
+reduced tree (optimised),3,2,0.5163
+reduced tree (optimised),3,3,0.5249
+reduced tree (optimised),3,4,0.5206
+reduced tree (optimised),3,5,0.5190
+reduced tree (optimised),3,6,0.5160
+reduced tree (optimised),3,7,0.5282
+reduced tree (optimised),3,8,0.5248
+reduced tree (optimised),3,9,0.5091
+reduced tree (optimised),3,10,0.5113
+reduced tree (optimised),3,11,0.5121
+reduced tree (optimised),3,12,0.5135
+reduced tree (optimised),3,13,0.5056
+reduced tree (optimised),3,14,0.5202
+reduced tree (optimised),3,15,0.5186
+reduced tree (optimised),3,16,0.5271
+reduced tree (optimised),3,17,0.5155
+reduced tree (optimised),3,18,0.5345
+reduced tree (optimised),3,19,0.5188
+reduced tree (optimised),3,20,0.5103
+reduced tree (optimised),3,21,0.5192
+reduced tree (optimised),3,22,0.5139
+reduced tree (optimised),3,23,0.5255
+reduced tree (optimised),3,24,0.5214
+reduced tree (optimised),3,25,0.5124
+reduced tree (optimised),3,26,0.5175
+reduced tree (optimised),3,27,0.5133
+reduced tree (optimised),3,28,0.5191
+reduced tree (optimised),3,29,0.5109
+reduced tree (optimised),3,30,0.5281
+reduced tree (optimised),3,31,0.5373
+reduced tree (optimised),3,32,0.5282
+reduced tree (optimised),3,33,0.5286
+reduced tree (optimised),3,34,0.5132
+reduced tree (optimised),3,35,0.5131
+reduced tree (optimised),3,36,0.5150
+reduced tree (optimised),3,37,0.5180
+reduced tree (optimised),3,38,0.5260
+reduced tree (optimised),3,39,0.5137
+reduced tree (optimised),3,40,0.5175
+reduced tree (optimised),3,41,0.5238
+reduced tree (optimised),3,42,0.5279
+reduced tree (optimised),3,43,0.5212
+reduced tree (optimised),3,44,0.5181
+reduced tree (optimised),3,45,0.5218
+reduced tree (optimised),3,46,0.5308
+reduced tree (optimised),3,47,0.5151
+reduced tree (optimised),3,48,0.5152
+reduced tree (optimised),3,49,0.5314
+reduced tree (optimised),3,50,0.5225
+reduced tree (optimised),3,51,0.5171
+reduced tree (optimised),3,52,0.5238
+reduced tree (optimised),3,53,0.5165
+reduced tree (optimised),3,54,0.5417
+reduced tree (optimised),3,55,0.5399
+reduced tree (optimised),3,56,0.5620
+reduced tree (optimised),3,57,0.5270
+reduced tree (optimised),3,58,0.5201
+reduced tree (optimised),3,59,0.5194
+reduced tree (optimised),3,60,0.5303
+reduced tree (optimised),3,61,0.5560
+reduced tree (optimised),3,62,0.5305
+reduced tree (optimised),3,63,0.5116
+reduced tree (optimised),3,64,0.5160
+reduced tree (optimised),3,65,0.5189
+reduced tree (optimised),3,66,0.5168
+reduced tree (optimised),3,67,0.5220
+reduced tree (optimised),3,68,0.5264
+reduced tree (optimised),3,69,0.5249
+reduced tree (optimised),3,70,0.5218
+reduced tree (optimised),3,71,0.5181
+reduced tree (optimised),3,72,0.5206
+reduced tree (optimised),3,73,0.5136
+reduced tree (optimised),3,74,0.5242
+reduced tree (optimised),3,75,0.5200
+reduced tree (optimised),3,76,0.5354
+reduced tree (optimised),3,77,0.5228
+reduced tree (optimised),3,78,0.5213
+reduced tree (optimised),3,79,0.5143
+reduced tree (optimised),3,80,0.5042
+reduced tree (optimised),3,81,0.5053
+reduced tree (optimised),3,82,0.5165
+reduced tree (optimised),3,83,0.5012
+reduced tree (optimised),3,84,0.5194
+reduced tree (optimised),3,85,0.5106
+reduced tree (optimised),3,86,0.5078
+reduced tree (optimised),3,87,0.5015
+reduced tree (optimised),3,88,0.5056
+reduced tree (optimised),3,89,0.5017
+reduced tree (optimised),3,90,0.4981
+reduced tree (optimised),3,91,0.5173
+reduced tree (optimised),3,92,0.5246
+reduced tree (optimised),3,93,0.5021
+reduced tree (optimised),3,94,0.5063
+reduced tree (optimised),3,95,0.4981
+reduced tree (optimised),3,96,0.5079
+reduced tree (optimised),3,97,0.5129
+reduced tree (optimised),3,98,0.5021
+reduced tree (optimised),3,99,0.5039
+reduced tree (optimised),3,100,0.5132
+reduced tree (optimised),3,101,0.5194
+reduced tree (optimised),3,102,0.5038
+reduced tree (optimised),3,103,0.5094
+reduced tree (optimised),3,104,0.4988
+reduced tree (optimised),3,105,0.4963
+reduced tree (optimised),3,106,0.5087
+reduced tree (optimised),3,107,0.5028
+reduced tree (optimised),3,108,0.5188
+reduced tree (optimised),3,109,0.5136
+reduced tree (optimised),3,110,0.5073
+reduced tree (optimised),3,111,0.5058
+reduced tree (optimised),3,112,0.5026
+reduced tree (optimised),3,113,0.5029
+reduced tree (optimised),3,114,0.4966
+reduced tree (optimised),3,115,0.5194
+reduced tree (optimised),3,116,0.5059
+reduced tree (optimised),3,117,0.5274
+reduced tree (optimised),3,118,0.5115
+reduced tree (optimised),3,119,0.5095
+reduced tree (optimised),3,120,0.5129
+reduced tree (optimised),3,121,0.5116
+reduced tree (optimised),3,122,0.5094
+reduced tree (optimised),3,123,0.5127
+reduced tree (optimised),3,124,0.5028
+reduced tree (optimised),3,125,0.5088
+reduced tree (optimised),3,126,0.5036
+reduced tree (optimised),3,127,0.5060
+reduced tree (optimised),3,128,0.5308
+reduced tree (optimised),3,129,0.4975
+reduced tree (optimised),3,130,0.5000
+reduced tree (optimised),3,131,0.5182
+reduced tree (optimised),3,132,0.4975
+reduced tree (optimised),3,133,0.5005
+reduced tree (optimised),3,134,0.5040
+reduced tree (optimised),3,135,0.5099
+reduced tree (optimised),3,136,0.5039
+reduced tree (optimised),3,137,0.4991
+reduced tree (optimised),3,138,0.5019
+reduced tree (optimised),3,139,0.5085
+reduced tree (optimised),3,140,0.5254
+reduced tree (optimised),3,141,0.5109
+reduced tree (optimised),3,142,0.5112
+reduced tree (optimised),3,143,0.5105
+reduced tree (optimised),3,144,0.5052
+reduced tree (optimised),3,145,0.5096
+reduced tree (optimised),3,146,0.5021
+reduced tree (optimised),3,147,0.6128
+reduced tree (optimised),3,148,0.5290
+reduced tree (optimised),3,149,0.5211
+reduced tree (optimised),3,150,0.5121
+reduced tree (optimised),3,151,0.5169
+reduced tree (optimised),3,152,0.5145
+reduced tree (optimised),3,153,0.5044
+reduced tree (optimised),3,154,0.5184
+reduced tree (optimised),3,155,0.5057
+reduced tree (optimised),3,156,0.5080
+reduced tree (optimised),3,157,0.5306
+reduced tree (optimised),3,158,0.5170
+reduced tree (optimised),3,159,0.5206
+reduced tree (optimised),3,160,0.5085
+reduced tree (optimised),3,161,0.5179
+reduced tree (optimised),3,162,0.5222
+reduced tree (optimised),3,163,0.5075
+reduced tree (optimised),3,164,0.5146
+reduced tree (optimised),3,165,0.5087
+reduced tree (optimised),3,166,0.5036
+reduced tree (optimised),3,167,0.5098
+reduced tree (optimised),3,168,0.5054
+reduced tree (optimised),3,169,0.5253
+reduced tree (optimised),3,170,0.5181
+reduced tree (optimised),3,171,0.5185
+reduced tree (optimised),3,172,0.5052
+reduced tree (optimised),3,173,0.5120
+reduced tree (optimised),3,174,0.5040
+reduced tree (optimised),3,175,0.5111
+reduced tree (optimised),3,176,0.5056
+reduced tree (optimised),3,177,0.5161
+reduced tree (optimised),3,178,0.5131
+reduced tree (optimised),3,179,0.5028
+reduced tree (optimised),3,180,0.5026
+reduced tree (optimised),3,181,0.5206
+reduced tree (optimised),3,182,0.5178
+reduced tree (optimised),3,183,0.5102
+reduced tree (optimised),3,184,0.5207
+reduced tree (optimised),3,185,0.5221
+reduced tree (optimised),3,186,0.5071
+reduced tree (optimised),3,187,0.5001
+reduced tree (optimised),3,188,0.5066
+reduced tree (optimised),3,189,0.5030
+reduced tree (optimised),3,190,0.5269
+reduced tree (optimised),3,191,0.5106
+reduced tree (optimised),3,192,0.5080
+reduced tree (optimised),3,193,0.5187
+reduced tree (optimised),3,194,0.5102
+reduced tree (optimised),3,195,0.5046
+reduced tree (optimised),3,196,0.5094
+reduced tree (optimised),3,197,0.5022
+reduced tree (optimised),3,198,0.5184
+reduced tree (optimised),3,199,0.5090

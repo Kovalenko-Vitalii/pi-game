@@ -1,0 +1,228 @@
+{
+ "meta": {
+  "trained": "2026-12-15T23:27:29",
+  "trials": 172,
+  "windows": 3184,
+  "depth": 6,
+  "people": [
+   "filip"
+  ],
+  "tested_on": "53 held-out trials",
+  "test_macro_f1": 0.9568050681040597
+ },
+ "cv_macro_f1": {
+  "2": 0.9201011670774841,
+  "3": 0.9020395351835457,
+  "4": 0.9135282404521868,
+  "5": 0.9198490713032168,
+  "6": 0.9250889161662441,
+  "8": 0.9195982964697118
+ },
+ "windows": {
+  "tree": {
+   "precision": {
+    "click": 0.8043478260869565,
+    "none": 1.0,
+    "shake": 0.9836065573770492
+   },
+   "recall": {
+    "click": 1.0,
+    "none": 0.9745547073791349,
+    "shake": 1.0
+   },
+   "f1": {
+    "click": 0.891566265060241,
+    "none": 0.9871134020618557,
+    "shake": 0.9917355371900827
+   },
+   "macro_f1": 0.9568050681040597,
+   "confusion": [
+    [
+     74,
+     0,
+     0
+    ],
+    [
+     18,
+     766,
+     2
+    ],
+    [
+     0,
+     0,
+     120
+    ]
+   ],
+   "false_alarm_rate_by_none_kind": {
+    "bump": 0.0,
+    "idle": 0.0,
+    "press": 0.0,
+    "steer": 0.0
+   }
+  },
+  "rule": {
+   "precision": {
+    "click": 0.5147058823529411,
+    "none": 0.9507575757575758,
+    "shake": 1.0
+   },
+   "recall": {
+    "click": 0.47297297297297297,
+    "none": 0.9580152671755725,
+    "shake": 1.0
+   },
+   "f1": {
+    "click": 0.49295774647887325,
+    "none": 0.9543726235741445,
+    "shake": 1.0
+   },
+   "macro_f1": 0.8157767900176726,
+   "confusion": [
+    [
+     35,
+     39,
+     0
+    ],
+    [
+     33,
+     753,
+     0
+    ],
+    [
+     0,
+     0,
+     120
+    ]
+   ],
+   "false_alarm_rate_by_none_kind": {
+    "bump": 0.055,
+    "idle": 0.0,
+    "press": 0.0,
+    "steer": 0.0
+   }
+  },
+  "small": {
+   "precision": {
+    "click": 0.7628865979381443,
+    "none": 1.0,
+    "shake": 0.975609756097561
+   },
+   "recall": {
+    "click": 1.0,
+    "none": 0.9669211195928753,
+    "shake": 1.0
+   },
+   "f1": {
+    "click": 0.8654970760233918,
+    "none": 0.9831824062095731,
+    "shake": 0.9876543209876543
+   },
+   "macro_f1": 0.9454446010735397,
+   "confusion": [
+    [
+     74,
+     0,
+     0
+    ],
+    [
+     23,
+     760,
+     3
+    ],
+    [
+     0,
+     0,
+     120
+    ]
+   ],
+   "false_alarm_rate_by_none_kind": {
+    "bump": 0.015,
+    "idle": 0.0,
+    "press": 0.0,
+    "steer": 0.0
+   }
+  }
+ },
+ "events": {
+  "tree": {
+   "click": {
+    "trials": 12,
+    "detected_right": 12,
+    "wrong_or_extra_event": 0
+   },
+   "shake": {
+    "trials": 10,
+    "detected_right": 6,
+    "wrong_or_extra_event": 4
+   },
+   "none_seconds": 92.7,
+   "false_events_per_minute": 0.0,
+   "false_events": {},
+   "latency_s": {
+    "click": 0.37,
+    "shake": 1.08
+   }
+  },
+  "rule": {
+   "click": {
+    "trials": 12,
+    "detected_right": 12,
+    "wrong_or_extra_event": 0
+   },
+   "shake": {
+    "trials": 10,
+    "detected_right": 10,
+    "wrong_or_extra_event": 0
+   },
+   "none_seconds": 92.7,
+   "false_events_per_minute": 1.29,
+   "false_events": {
+    "click": 2
+   },
+   "latency_s": {
+    "click": 0.75,
+    "shake": 1.19
+   }
+  },
+  "small": {
+   "click": {
+    "trials": 12,
+    "detected_right": 12,
+    "wrong_or_extra_event": 0
+   },
+   "shake": {
+    "trials": 10,
+    "detected_right": 6,
+    "wrong_or_extra_event": 4
+   },
+   "none_seconds": 92.7,
+   "false_events_per_minute": 0.0,
+   "false_events": {},
+   "latency_s": {
+    "click": 0.37,
+    "shake": 1.08
+   }
+  }
+ },
+ "rule": {
+  "shake_min_peaks": 6,
+  "shake_min_mean": 0.3,
+  "click_max_peaks": 4,
+  "click_min_peak": 1.0,
+  "click_min_tail": 0.25,
+  "click_max_drift": 0.8
+ },
+ "feature_importance": {
+  "n_peaks": 0.9491006882820237,
+  "peak_max": 0.028458833340321822,
+  "z_share": 0.006595589919854485,
+  "first_peak_pos": 0.005696445390316091,
+  "quiet_tail": 0.0055669277388054475,
+  "std_hp": 0.0020375035110320595,
+  "peak_interval": 0.0018511044884510074,
+  "drift": 0.0006929073291955261,
+  "rms_mag": 0.0,
+  "mag_max": 0.0,
+  "peak_mean": 0.0
+ }
+}
