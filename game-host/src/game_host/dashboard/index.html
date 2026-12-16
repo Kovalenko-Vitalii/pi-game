@@ -73,7 +73,7 @@
     </div>
     <h3>What is stored</h3>
     <p class="note">The motion data stays on the controller: only the decision (shake or click, with a confidence) is sent. This page keeps the latest live reading in memory and counts messages; it does <b>not</b> save the motion stream.
-      Gestures and connection changes are written to <code>data/audit.jsonl</code> with a time, nothing else.</p>
+      Gestures and connection changes are written to <code>data/audit.jsonl</code> with a time, nothing else. Entries older than one week are deleted.</p>
     <p class="note">The gap numbers describe how steadily the controller's messages arrive (it sends at least every 0.1 s). They are not a delay: the controller and this machine have different clocks.</p>
   </details>
 </main>

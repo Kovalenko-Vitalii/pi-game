@@ -92,6 +92,18 @@ def test_history_survives_a_restart(tmp_path):
     assert [e["type"] for e in m2.events_since(0)] == ["shake"] and m2.snapshot()["gestures"]["counts"]["shake"] == 1
 
 
+def test_entries_older_than_a_week_are_deleted(tmp_path):
+    m, c = make(tmp_path)
+    m.handle(TOPIC + "/event", b'{"type":"shake","confidence":0.8}')
+    c.tick(7 * 24 * 3600); m.purge_old()                      # exactly a week old: still kept
+    assert len(m.events_since(0)) == 1
+    m.handle(TOPIC + "/event", b'{"type":"click","confidence":0.9}')
+    c.tick(1); m.purge_old()                                  # the shake is now older than a week, the click is not
+    assert [e["type"] for e in m.events_since(0)] == ["click"] and m.snapshot()["gestures"]["counts"] == {"shake": 0, "click": 1}
+    kinds = [json.loads(x)["kind"] for x in (tmp_path / "audit.jsonl").read_text().splitlines()]
+    assert kinds == ["event", "purge"]                        # the old lines are gone; a note that a deletion happened is left
+
+
 def test_broker_changes_are_logged(tmp_path):
     m, c = make(tmp_path)
     m.set_broker(True, "localhost:1883"); m.set_broker(True, "localhost:1883"); m.set_broker(False)

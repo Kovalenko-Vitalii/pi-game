@@ -4,6 +4,7 @@ Data minimisation, on purpose:
   - the motion stream (arcade/controller/state) is NOT stored: only the latest message and running counters live in memory
   - gesture events and connection changes are kept (last 500 in memory, all in the audit file data/audit.jsonl), as a whitelist:
     kind, type, confidence and the controller's own timestamp. Nothing else a message might carry is copied.
+  - retention: one week. Anything logged more than 7 days ago is deleted, from the file and from the table
 """
 from __future__ import annotations
 
@@ -21,6 +22,7 @@ TOPIC = "arcade/controller"
 GESTURES = ("shake", "click")
 FRESH = 1.5            # seconds without a state message before the controller counts as gone (the same rule as the game)
 MAX_PAYLOAD = 2048
+RETENTION_S = 7 * 24 * 3600   # how long the audit trail is kept: one week
 log = logging.getLogger("game_host.monitor")
 
 
@@ -51,6 +53,7 @@ class Monitor:
         self.events = deque(maxlen=keep)
         self.counts = Counter()
         self.next_id = 1
+        self.purge_old()                         # a dashboard started after a long break clears the old log first
         self._load_history(keep)
         self._audit({"kind": "start"})
 
@@ -68,6 +71,36 @@ class Monitor:
                 f.write(json.dumps(rec, separators=(",", ":")) + "\n")
         except OSError as e:
             log.warning("audit file: %s", e)
+
+    def _cutoff(self):
+        """The oldest time still kept: 7 days ago, as the same text the log uses for times."""
+        return self._iso(self.clock() - RETENTION_S)
+
+    def purge_old(self):
+        """Retention: drop everything logged more than a week ago, from the table and the file."""
+        cutoff = self._cutoff()
+        with self.lock:
+            self.events = deque((e for e in self.events if e["ts"] >= cutoff), maxlen=self.events.maxlen)
+            self.counts = Counter(e["type"] for e in self.events)
+            if not self.audit_path or not self.audit_path.exists():
+                return
+            try:
+                lines = self.audit_path.read_text().splitlines()
+                keep = []
+                for line in lines:
+                    try:
+                        if json.loads(line)["ts"] >= cutoff:
+                            keep.append(line)
+                    except (ValueError, KeyError, TypeError):
+                        pass                              # a line we cannot read is not worth keeping
+                if len(keep) == len(lines):
+                    return
+                tmp = self.audit_path.with_suffix(".tmp")
+                tmp.write_text("".join(line + "\n" for line in keep))
+                tmp.replace(self.audit_path)
+                self._audit({"kind": "purge", "before": cutoff, "removed": len(lines) - len(keep)})
+            except OSError as e:
+                log.warning("retention: %s", e)
 
     def _load_history(self, keep):
         """Earlier gesture events from the audit file, so a restart does not empty the table."""
@@ -191,6 +224,15 @@ class Monitor:
 
 def _r(v):
     return None if v is None else round(v, 1)
+
+
+def start_retention(monitor, every=3600):
+    """Once an hour, delete whatever is older than the retention period."""
+    def loop():
+        while True:
+            time.sleep(every)
+            monitor.purge_old()
+    threading.Thread(target=loop, daemon=True, name="retention").start()
 
 
 def start_feed(monitor, host="localhost", port=1883, user=None, password=None):

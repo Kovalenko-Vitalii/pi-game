@@ -8,7 +8,7 @@ from pathlib import Path
 
 import os
 
-from .monitor import Monitor, start_feed
+from .monitor import Monitor, start_feed, start_retention
 from .webserver import create_app
 
 DEFAULT_WEB = Path(__file__).resolve().parents[3] / "web"
@@ -36,6 +36,7 @@ def main(argv=None):
     monitor = None
     if not a.no_dashboard:
         monitor = Monitor(a.audit_file)
+        start_retention(monitor)               # the log is kept for one week
         # credentials, when the broker has them (R8), come from the environment, never from a file in the repo
         start_feed(monitor, a.mqtt_host, a.mqtt_port, os.environ.get("ARCADE_MQTT_USER"), os.environ.get("ARCADE_MQTT_PASSWORD"))
         logging.getLogger("game_host").info("dashboard on http://localhost:%d/dashboard", a.port)
