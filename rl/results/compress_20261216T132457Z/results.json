@@ -1,0 +1,43 @@
+{
+  "model": "sumo_dqn_hard_50k.json",
+  "rounds": 500,
+  "eval_seed": 10000,
+  "results": {
+    "original": {
+      "against Hard": 0.554,
+      "against the charger": 0.842
+    },
+    "prune 30%": {
+      "against Hard": 0.016,
+      "against the charger": 0.31
+    },
+    "prune 50%": {
+      "against Hard": 0.0,
+      "against the charger": 0.008
+    },
+    "prune 70%": {
+      "against Hard": 0.0,
+      "against the charger": 0.0
+    },
+    "prune 90%": {
+      "against Hard": 0.0,
+      "against the charger": 0.0
+    },
+    "int8": {
+      "against Hard": 0.454,
+      "against the charger": 0.84
+    },
+    "int6": {
+      "against Hard": 0.164,
+      "against the charger": 0.732
+    },
+    "int4": {
+      "against Hard": 0.0,
+      "against the charger": 0.0
+    },
+    "int2": {
+      "against Hard": 0.0,
+      "against the charger": 0.01
+    }
+  }
+}

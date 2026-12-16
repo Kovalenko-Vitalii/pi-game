@@ -1,0 +1,37 @@
+{
+  "settings": {
+    "episodes": 50000,
+    "seed": 0,
+    "train_minutes": 16.5,
+    "eval_rounds": 500,
+    "eval_seed": 10000,
+    "last_500_training_win_rate": 0.224,
+    "weights": "sumo_dqn_hard_50k.json"
+  },
+  "results": {
+    "new, trained against Hard": {
+      "against Hard": {
+        "win": 0.554,
+        "loss": 0.446,
+        "draw": 0.0
+      },
+      "against the charger": {
+        "win": 0.842,
+        "loss": 0.158,
+        "draw": 0.0
+      }
+    },
+    "old, trained against the charger": {
+      "against Hard": {
+        "win": 0.144,
+        "loss": 0.856,
+        "draw": 0.0
+      },
+      "against the charger": {
+        "win": 0.872,
+        "loss": 0.128,
+        "draw": 0.0
+      }
+    }
+  }
+}

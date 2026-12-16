@@ -1,0 +1,37 @@
+{
+  "settings": {
+    "episodes": 3000,
+    "seed": 0,
+    "train_minutes": 1.0,
+    "eval_rounds": 500,
+    "eval_seed": 10000,
+    "last_500_training_win_rate": 0.272,
+    "weights": "/Users/filip/Desktop/pi-arcade/rl/sumo_dqn_hard.json"
+  },
+  "results": {
+    "new, trained against Hard": {
+      "against Hard": {
+        "win": 0.226,
+        "loss": 0.774,
+        "draw": 0.0
+      },
+      "against the charger": {
+        "win": 0.826,
+        "loss": 0.174,
+        "draw": 0.0
+      }
+    },
+    "old, trained against the charger": {
+      "against Hard": {
+        "win": 0.144,
+        "loss": 0.856,
+        "draw": 0.0
+      },
+      "against the charger": {
+        "win": 0.872,
+        "loss": 0.128,
+        "draw": 0.0
+      }
+    }
+  }
+}
